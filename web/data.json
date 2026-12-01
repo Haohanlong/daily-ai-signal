@@ -1,19 +1,35 @@
 [
   {
-    "title": "Google account banned due to Gemini usage?",
-    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1/",
     "source": "Hacker News",
     "summary_raw": "",
-    "score": 569,
-    "fetched_at": "2026-11-30T06:56:24.122129",
-    "summary_zh": "近日，多名用户反馈其Google账号因使用Gemini相关功能而被无故封禁，且申诉渠道存在响应延迟。此事件引发了公众对AI内容审核机制及其账号安全风险的广泛担忧，凸显了在部署生成式AI时，平台合规边界与用户权益保障之间存在的矛盾。",
+    "score": 736,
+    "fetched_at": "2026-12-01T14:57:35.372640",
+    "summary_zh": "Anthropic发布了关于格密码（Lattice Cryptography）的初步评估报告，探讨了此类算法在抗量子计算攻击中的安全性。这项研究对于后量子密码学的发展具有重要参考价值，有助于评估当前加密标准在未来量子威胁下的防御能力。",
+    "personas": [
+      "student"
+    ],
+    "takeaways": {},
+    "persona_labels": [
+      "学生"
+    ]
+  },
+  {
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "url": "https://weights-as-code.pages.dev/",
+    "source": "Hacker News",
+    "summary_raw": "",
+    "score": 517,
+    "fetched_at": "2026-12-01T14:57:34.850121",
+    "summary_zh": "一位开发者成功通过 Gemini 4 生成的底层代码构建了一个大语言模型，并实现了初始权重的直接写入。此举验证了 AI 自主编写模型架构与参数的可行性，标志着从“辅助编码”向“AI 自行构建 AI”迈出了重要一步。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "若你的产品重度依赖Google API，需警惕平台策略波动带来的断供风险，建议尽早考虑多模型混用或私有化部署方案。",
-      "developer": "将AI集成到应用时，必须建立完善的合规与风控预警，以免因模型误判触发账号关联封禁，导致整个服务链条瘫痪。"
+      "founder": "AI已能自我进化，未来模型研发成本将大幅缩减，建议关注技术杠杆对行业护城河的影响。",
+      "developer": "这是AI自我迭代的实验雏形，重点在于AI生成的底层权重逻辑，建议深入研究其架构生成路径。"
     },
     "persona_labels": [
       "创业者",
@@ -21,107 +37,41 @@
     ]
   },
   {
-    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-    "source": "Hacker News",
-    "summary_raw": "",
-    "score": 377,
-    "fetched_at": "2026-11-30T06:56:24.737115",
-    "summary_zh": "Anthropic在密码分析理论领域取得重要突破，通过研究大语言模型如何理解内部表征，成功揭示了人工神经网络的认知机制。这一发现不仅提升了模型的可解释性，也为AI安全和密码系统的防御分析提供了全新的技术路径，具有重要的学术与安全价值。",
-    "personas": [
-      "student",
-      "developer"
-    ],
-    "takeaways": {
-      "student": "AI正在从黑盒变透明，这项突破能让你看懂大模型内部究竟是如何思考和处理信息的。",
-      "developer": "大模型的内部表征研究有了新进展，这直接关系到未来构建更安全、可控的AI系统及加密防御技术。"
-    },
-    "persona_labels": [
-      "学生",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Claude and I found a dwarf planet candidate",
-    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
     "source": "Hacker News",
     "summary_raw": "",
     "score": 291,
-    "fetched_at": "2026-11-30T06:56:23.888598",
-    "summary_zh": "AI研究者通过与Claude模型协作，在天文数据中分析并识别出了一颗新的矮行星候选天体。这一成果展示了人工智能在辅助科研人员处理海量科学数据、加速深空探测发现方面的巨大潜力。",
+    "fetched_at": "2026-12-01T14:57:35.372639",
+    "summary_zh": "研究人员提出了一种针对整格与模格问题的量子拟多项式时间算法。这一突破性进展显著降低了破解格密码的计算难度，对当前后量子密码学的安全性构成了潜在挑战。",
     "personas": [
-      "student",
-      "creator"
+      "developer",
+      "founder"
     ],
     "takeaways": {
-      "student": "AI已不再仅是聊天工具，它是能帮你处理海量数据、在科研领域加速科学发现的顶级辅助工具。",
-      "creator": "AI辅助科研本身就是极佳的科普素材，你可以通过这个案例切入，探讨AI未来如何重塑人类探索宇宙的方式。"
+      "developer": "这是后量子密码学的底层警报，意味着你目前使用的加密算法正面临被量子计算机攻破的风险，需密切关注加密标准迁移进度。",
+      "founder": "格密码作为后量子安全基石受到算法冲击，相关安全产品的技术路径可能需要提前预判迭代，以避免未来产品架构被迫重构。"
     },
     "persona_labels": [
-      "学生",
-      "内容创作者"
+      "程序员",
+      "创业者"
     ]
   },
   {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
     "source": "OpenAI Blog",
-    "summary_raw": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+    "summary_raw": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
     "score": 0,
-    "fetched_at": "2026-11-30T06:56:25.527574",
-    "summary_zh": "GPT-6模型已展现出直接设计蛋白质结构与序列的能力，并通过推理和代码生成实现了针对五种靶点的有效结合。这一进展标志着大语言模型从文本处理跨越至生物工程领域，展示了其在复杂分子设计中的潜在科研价值。",
-    "personas": [
-      "founder",
-      "student",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "生物计算赛道将迎来降维打击，利用AI模型缩短药物研发周期已具备商业落地潜力，建议关注早期研发平台的投资机遇。",
-      "student": "AI不再局限于聊天写代码，通过跨学科学习理解AI在生命科学的应用，将成为未来科研与生物医药领域极具竞争力的复合人才。",
-      "developer": "模型推理已能生成复杂的物理结构数据，这标志着大模型在垂类工程领域的落地能力迈上新台阶，需关注AI在硬科技方向的开发范式。"
-    },
-    "persona_labels": [
-      "创业者",
-      "学生",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Searching for distant planets with Astra",
-    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "source": "OpenAI Blog",
-    "summary_raw": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "score": 0,
-    "fetched_at": "2026-11-30T06:56:25.527589",
-    "summary_zh": "两位天文爱好者利用 AI 模型 Codex 和 Astra 对 NASA 开普勒及 TESS 望远镜的公开数据进行分析，成功挖掘出多颗潜在系外行星。这一成果展示了人工智能在处理海量天文观测数据、降低科研门槛方面的巨大潜力，为非专业人士参与深空探索开辟了新路径。",
-    "personas": [
-      "student",
-      "creator"
-    ],
-    "takeaways": {
-      "student": "科研门槛正在被AI大幅拉低，普通人借助大模型分析公开数据也能做出足以发表的专业级成果。",
-      "creator": "这是一个极佳的科普选题，讲述AI如何让天文爱好者成为“行星猎人”，能引发公众对科技赋能个人潜力的好奇。"
-    },
-    "persona_labels": [
-      "学生",
-      "内容创作者"
-    ]
-  },
-  {
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "source": "OpenAI Blog",
-    "summary_raw": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "score": 0,
-    "fetched_at": "2026-11-30T06:56:25.527592",
-    "summary_zh": "初创公司 Intentful 推出了名为 Aria 的 AI “点”（dots）助手，旨在通过自动化处理调研、撰写提案及筛查消息等繁琐工作，帮助用户从重复性事务中解放出来。这一工具的价值在于将 AI 嵌入具体的工作流，通过主动解决问题提升效率，为企业节省出更多用于业务增长的时间。",
+    "fetched_at": "2026-12-01T14:57:36.223411",
+    "summary_zh": null,
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "别再被琐事困住，利用这类AI工具将核心业务流程自动化，能低成本提升团队人效，让你可以腾出更多时间抓战略。",
-      "developer": "这是将AI产品化的一个典型案例，你可以学习如何把LLM能力封装进具体的业务工作流，而不只是停留在聊天对话界面。"
+      "founder": "企业AI已从简单的对话聊天进化为自动执行任务的代理系统，这是提升客户服务人效的新风口。",
+      "developer": "该平台通过一套标准化框架让企业业务逻辑接入Web代理，可重点关注其如何实现系统间的自动化协同。"
     },
     "persona_labels": [
       "创业者",
@@ -129,20 +79,49 @@
     ]
   },
   {
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "source": "TechCrunch AI",
-    "summary_raw": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "OpenAI Blog",
+    "summary_raw": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
     "score": 0,
-    "fetched_at": "2026-11-30T06:56:25.886362",
-    "summary_zh": "两家初创公司正致力于开发智能隐形眼镜与智能创可贴，将电子设备直接集成于人体眼球及皮肤表面。这一进展标志着可穿戴技术从外部设备向贴合人体的“生物电子”形态演进，预示着医疗监测与交互方式的重大变革。",
+    "fetched_at": "2026-12-01T14:57:36.223425",
+    "personas": [
+      "student"
+    ],
+    "takeaways": {},
+    "persona_labels": [
+      "学生"
+    ]
+  },
+  {
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "source": "OpenAI Blog",
+    "summary_raw": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "score": 0,
+    "fetched_at": "2026-12-01T14:57:36.223428",
+    "personas": [
+      "student"
+    ],
+    "takeaways": {},
+    "persona_labels": [
+      "学生"
+    ]
+  },
+  {
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "source": "TechCrunch AI",
+    "summary_raw": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+    "score": 0,
+    "fetched_at": "2026-12-01T14:57:37.395616",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "生物电子是下一代医疗蓝海，需关注医疗器械认证与传感器小型化技术的融合，提前布局人体植入类硬件的赛道。",
-      "developer": "软硬件交互将深入皮肤与眼球，需重点钻研低功耗生物兼容传感器开发及人体实时生理数据的处理算法。"
+      "founder": "数据敏感型企业现在能把Claude部署在私有云环境，这为你构建高性能、强隐私的AI闭环应用扫清了合规障碍。",
+      "developer": "无需再依赖远程API，你可以直接在本地架构中运行最顶尖的Claude模型，彻底解决数据传输延迟与隐私泄露的痛点。"
     },
     "persona_labels": [
       "创业者",
@@ -150,45 +129,83 @@
     ]
   },
   {
-    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
     "source": "TechCrunch AI",
-    "summary_raw": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+    "summary_raw": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
     "score": 0,
-    "fetched_at": "2026-11-30T06:56:25.886368",
-    "summary_zh": "一位对冲基金经理因试图通过AI“优化”约会过程，秘密录制与约会对象的对话而引发争议。此事件再次敲响了AI技术伦理的警钟，凸显了在追求个人效率时，如何界定隐私边界与道德底线正成为科技应用中的关键议题。",
-    "personas": [
-      "founder",
-      "creator"
-    ],
-    "takeaways": {
-      "founder": "产品切入点不能挑战法律底线，隐私合规与伦理边界是决定项目生命周期的关键，必须在研发初期建立红线机制。",
-      "creator": "这起争议事件极具话题性，适合剖析‘AI工具滥用’背后的道德困境，能引发用户对隐私与科技边界的深度探讨。"
-    },
-    "persona_labels": [
-      "创业者",
-      "内容创作者"
-    ]
-  },
-  {
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "source": "TechCrunch AI",
-    "summary_raw": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-    "score": 0,
-    "fetched_at": "2026-11-30T06:56:25.886370",
-    "summary_zh": "印度AI开发平台Rocket宣布将关闭业务，此前该公司的预定融资计划被投资方临时取消，导致现金流仅剩数月。作为Replit和Lovable的竞争对手，Rocket曾获得Accel和Salesforce Ventures等知名机构支持，此次倒闭凸显了资本市场对AI初创公司融资要求的收紧。",
+    "fetched_at": "2026-12-01T14:57:37.395625",
     "personas": [
       "founder",
       "student"
     ],
     "takeaways": {
-      "founder": "验证了当前资本对纯AI开发工具的耐心有限，在尚未盈利前，必须尽快建立起极高的用户壁垒或变现闭环。",
-      "student": "了解AI工具赛道激烈的竞争现状，明白即便是拥有顶级风投支持的明星项目，一旦融资断档也可能迅速崩盘。"
+      "founder": "肠道健康赛道正从基础检测向AI深度解读转型，提供个性化饮食方案的数据服务具有极高的商业化潜力。",
+      "student": "AI正在从屏幕走向生物科技，利用呼吸分析加算法预测健康是跨学科结合的一个前沿发展方向。"
     },
     "persona_labels": [
       "创业者",
       "学生"
+    ]
+  },
+  {
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "source": "TechCrunch AI",
+    "summary_raw": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+    "score": 0,
+    "fetched_at": "2026-12-01T14:57:37.395628",
+    "personas": [
+      "founder",
+      "creator"
+    ],
+    "takeaways": {
+      "founder": "当市场对单纯的大模型抱有怀疑时，拥有垂直场景落地能力的AI企业依然是资本眼中的潜力股。",
+      "creator": "可以盘点下AI投资圈的风向转变，从疯狂烧钱的“大模型”转向更务实、注重商业闭环的AI应用。"
+    },
+    "persona_labels": [
+      "创业者",
+      "内容创作者"
+    ]
+  },
+  {
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "source": "Google AI Blog",
+    "summary_raw": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+    "score": 0,
+    "fetched_at": "2026-12-01T14:57:37.609707",
+    "personas": [
+      "developer",
+      "founder"
+    ],
+    "takeaways": {
+      "developer": "AI辅助编程正从简单的补全转向自动执行完整任务，你需要学习如何拆解需求来驾驭这些智能代理。",
+      "founder": "软件开发成本将大幅降低，行业竞争核心从单纯的编码能力转向如何利用AI代理构建高效的业务交付流。"
+    },
+    "persona_labels": [
+      "程序员",
+      "创业者"
+    ]
+  },
+  {
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "source": "Google AI Blog",
+    "summary_raw": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\" />Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "score": 0,
+    "fetched_at": "2026-12-01T14:57:37.609716",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "大模型训练的数据隐私合规已成风向，企业需重新评估用户数据使用的授权边界，避免潜在的法律和信任风险。",
+      "developer": "在调用搜索API时需警惕模型训练数据的权限更新，建议及时查阅官方文档更新接口配置，确保应用行为符合数据使用协议。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
     ]
   },
   {
@@ -197,15 +214,14 @@
     "source": "Google AI Blog",
     "summary_raw": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\" />Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
     "score": 0,
-    "fetched_at": "2026-11-30T06:56:26.054467",
-    "summary_zh": "金州勇士队宣布与Google Gemini达成战略合作，将利用Gemini的人工智能技术优化球队的商业运营，并为勇士队、Valkyries队及大通中心球馆的球迷提供个性化的交互体验。此举标志着AI技术正深度融入职业体育的经营与互动环节，为赛事商业化与粉丝参与度带来了全新的数字化路径。",
+    "fetched_at": "2026-12-01T14:57:37.609718",
     "personas": [
       "founder",
       "creator"
     ],
     "takeaways": {
-      "founder": "职业体育正通过AI重塑商业模式，展示了利用大模型优化运营并提升粉丝留存的落地路径，值得传统行业借鉴。",
-      "creator": "体育+AI的跨界合作是极佳的科技类话题，你可以从球迷互动体验升级的角度，制作关于AI改变未来观赛方式的内容。"
+      "founder": "AI应用已从通用对话转向深度业务垂直化，利用私有数据为特定组织提供决策支持是未来企业服务的核心竞争力。",
+      "creator": "这展示了AI在体育娱乐业的高阶玩法，你可以用它策划出一期关于AI如何重塑粉丝参与感和职业运动管理的话题内容。"
     },
     "persona_labels": [
       "创业者",
@@ -213,104 +229,62 @@
     ]
   },
   {
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "source": "Google AI Blog",
-    "summary_raw": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-    "score": 0,
-    "fetched_at": "2026-11-30T06:56:26.054472",
-    "summary_zh": "谷歌正在将搜索功能向“个人智能”方向升级，深度整合Gmail、Drive、相册及日历等个人数据。此举标志着搜索重心从全网信息检索转向个性化助理服务，旨在让搜索更懂用户的私人信息。",
-    "personas": [
-      "founder",
-      "creator"
-    ],
-    "takeaways": {
-      "founder": "搜索逻辑将从全网索引转向私人化，未来依赖谷歌生态的垂直应用需警惕被内置功能取代。",
-      "creator": "AI搜索正转向个人化，未来可制作“如何高效管理碎片化私人数据”的实操类测评视频。"
-    },
-    "persona_labels": [
-      "创业者",
-      "内容创作者"
-    ]
-  },
-  {
-    "title": "Introducing Tool Retrieval in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-    "source": "Google AI Blog",
-    "summary_raw": "Gemini spark on a space background",
-    "score": 0,
-    "fetched_at": "2026-11-30T06:56:26.054474",
-    "summary_zh": "Google 为 Gemini API 引入了“工具检索”（Tool Retrieval）功能，支持模型在面对海量候选项时，自动根据任务需求从 API 库中筛选并调用最合适的工具。这一更新显著提升了复杂任务处理的自动化能力与效率，使模型能够更灵活地应对企业级开发中的多工具调用场景。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "这项更新能降低企业开发复杂AI应用的门槛，让你能用更低成本构建具备自动化处理能力的产品。",
-      "developer": "模型现在能自动从成百上千个API中筛选工具，这意味着你无需再手动编写复杂的路由逻辑，开发效率将大幅提升。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "url": "https://huggingface.co/blog/video-trainium3",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
     "source": "Hugging Face Blog",
     "summary_raw": "",
     "score": 0,
-    "fetched_at": "2026-11-30T06:56:26.273245",
-    "summary_zh": "亚马逊云科技在 Trainium3 AI 加速芯片上成功运行了 LTX-2.5 视频生成模型。这一进展展示了其自研芯片在高性能多模态生成任务中的适配能力，为摆脱对英伟达硬件的依赖、构建高效能 AI 基础设施提供了新的技术路径。",
+    "fetched_at": "2026-12-01T14:57:37.895705",
     "personas": [
       "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "AWS自研芯片已能跑通视频生成，未来算力成本有望降低，企业在规划AI基础设施时可关注这种脱离英伟达依赖的新选择。",
-      "developer": "亚马逊正在优化Trainium3以兼容前沿视频模型，开发者可以持续关注其配套开发工具链，未来可能会有更具性价比的推理部署方案。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "source": "Hugging Face Blog",
-    "summary_raw": "",
-    "score": 0,
-    "fetched_at": "2026-11-30T06:56:26.273258",
-    "summary_zh": "llama.cpp 项目现已上线 AMD Ryzen CPU 和 Radeon GPU 的性能基准测试仪表板。该工具旨在通过可视化数据直观展示 AMD 硬件在运行大语言模型时的推理效率，为开发者和用户评估 AMD 平台的 AI 计算性能提供了重要参考。",
-    "personas": [
       "developer",
-      "founder"
+      "creator"
     ],
     "takeaways": {
-      "developer": "如果你想用AMD硬件跑本地大模型，现在可以通过基准测试直观对比显卡性能，方便你根据预算精准选型。",
-      "founder": "这意味着AMD硬件运行大模型的生态正日益成熟，在NVIDIA显卡供不应求时，你有了更高性价比的本地算力替代方案。"
+      "founder": "大模型开源生态已成气候，与其闭门造车，不如利用现有开源资源低成本构建AI业务竞争力。",
+      "developer": "开发者需关注主流开源库的变化与风向，这些模型和工具是当前构建AI应用最直接的技术基石。",
+      "creator": "AI技术门槛在大幅降低，你可以利用这些最新的开源工具，快速低成本制作出高质量的AI内容作品。"
     },
     "persona_labels": [
+      "创业者",
       "程序员",
-      "创业者"
+      "内容创作者"
     ]
   },
   {
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
     "source": "Hugging Face Blog",
     "summary_raw": "",
     "score": 0,
-    "fetched_at": "2026-11-30T06:56:26.273260",
-    "summary_zh": "英伟达发布了 Nemotron-3.5 系列模型，通过采用高质量开源数据集训练并优化架构，显著提升了推理速度与任务处理能力。此举标志着英伟达在开源大模型领域的进一步投入，为开发者提供了更高效、更具竞争力的部署选择。",
+    "fetched_at": "2026-12-01T14:57:37.895718",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "若你正计划打造企业级AI应用，英伟达此举意味着商用部署成本将进一步降低，你可以考虑切换至更高效的开源方案。",
-      "developer": "这是英伟达提供的底层优化新工具，通过更快的推理速度和更开放的数据集，能让你在本地部署模型时大幅提升效率。"
+      "founder": "开源模型正走向极致小型化，这意味着你可以以极低算力成本在本地部署高性能AI，大幅降低企业AI应用门槛。",
+      "developer": "这款混合架构模型提供了更灵活的本地部署选择，无需依赖巨型算力，非常适合嵌入式设备或对延迟敏感的应用开发。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
+    ]
+  },
+  {
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": "Hugging Face Blog",
+    "summary_raw": "",
+    "score": 0,
+    "fetched_at": "2026-12-01T14:57:37.895722",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "企业处理海量非结构化文档的成本将大幅降低，是构建垂直行业AI知识库的利器。",
+      "developer": "这款紧凑型模型在本地即可运行文档解析，能直接替代昂贵臃肿的API方案，提升开发效率。"
     },
     "persona_labels": [
       "创业者",
