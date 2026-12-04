@@ -1,21 +1,42 @@
 [
   {
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "source": "Hacker News",
+    "summary_raw": "",
+    "score": 141,
+    "fetched_at": "2026-12-04T00:16:28.989524",
+    "summary_zh": "DeepSeek-v4.1-Flash（7480亿参数版本）已实现仅在单张RTX 4090显卡上运行。这一进展显著降低了超大规模模型在消费级硬件上的部署门槛，展示了模型优化技术在资源受限场景下的突破性潜力。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "模型部署成本将迎来剧烈压缩，这意味着你的产品能以极低硬件支出跑起超大规模AI能力，商业壁垒需重新评估。",
+      "developer": "模型压缩与推理优化技术已出现颠覆性突破，这意味着你无需昂贵的企业级服务器，在个人工作站上即可深度调试巨量参数模型。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
+    ]
+  },
+  {
     "title": "Gemini 4 Live and Gemini 4 Live Translate",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
     "source": "Hacker News",
     "summary_raw": "",
-    "score": 99,
-    "fetched_at": "2026-12-02T20:40:35.131211",
-    "summary_zh": "谷歌正式发布 Gemini 4 Live 及其配套的实时翻译功能，进一步强化了多模态交互体验。该版本显著提升了语音响应的实时性和语言转换精度，标志着谷歌在 AI 实时对话与跨语言沟通领域的技术突破。",
+    "score": 132,
+    "fetched_at": "2026-12-04T00:16:28.078083",
+    "summary_zh": "谷歌发布了 Gemini 4 Live 及其配套的实时翻译功能，进一步强化了 AI 在语音交互与跨语言沟通场景下的即时处理能力。此次更新标志着 Gemini 迈向了更深度的多模态交互时代，提升了 AI 在复杂语境下的自然交流表现，是谷歌在实时 AI 助手领域竞争力的关键布局。",
     "personas": [
       "founder",
       "developer",
       "creator"
     ],
     "takeaways": {
-      "founder": "AI实时交互已成行业标配，利用这项技术整合进现有产品，能显著提升用户粘性与跨国市场竞争力。",
-      "developer": "谷歌通过提升响应速度和翻译精度，为多模态开发提供了更强大的API接口，建议重点研究其接入方案。",
-      "creator": "实时同声传译打破了内容生产的语言壁垒，你可以利用这项工具轻松制作面向全球观众的多语言优质短视频。"
+      "founder": "语音交互将成为下一代产品的刚需，建议评估将其接入现有业务以提升用户粘性与全球化获客能力。",
+      "developer": "重点关注其多模态API的低延迟优化，这意味着调用语音交互接口时不再需要处理繁琐的中间层转译环节。",
+      "creator": "这个功能极大降低了双语访谈和跨国内容创作的门槛，你可以尝试利用它制作更具国际视野的实时互动视频。"
     },
     "persona_labels": [
       "创业者",
@@ -24,261 +45,255 @@
     ]
   },
   {
-    "title": "SubQSavant: 4M Context Window LLM",
-    "url": "https://subq.ai/",
+    "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
+    "url": "https://github.com/parterburn/even-more-gestures",
     "source": "Hacker News",
     "summary_raw": "",
-    "score": 31,
-    "fetched_at": "2026-12-02T20:40:34.300548",
-    "summary_zh": "研究人员推出了名为 SubQSavant 的大语言模型，其上下文窗口达到了 400 万 Token 的量级。这一突破显著提升了 AI 处理超长文本序列的能力，为分析整本书籍、长篇代码库或海量文档提供了全新的技术路径。",
+    "score": 18,
+    "fetched_at": "2026-12-04T00:16:27.773612",
+    "summary_zh": "开发者发布了名为“Even More Gestures”的工具，为 Mac 触控板增加了支持 60 款主流应用的自定义手势预设。这一工具通过大幅扩展触控板的交互边界，显著提升了特定软件的操作效率，是高效办公用户优化 macOS 工作流的实用选择。",
     "personas": [
-      "founder",
       "developer",
-      "student"
+      "creator"
     ],
     "takeaways": {
-      "founder": "AI处理超长业务文档的能力跃升，你可以考虑将整库知识投喂给AI，极大降低企业知识库的构建和咨询成本。",
-      "developer": "这意味着你可以直接把整个工程源码丢给模型分析或排查BUG，长上下文的突破将重塑你对复杂代码库的理解与维护效率。",
-      "student": "这是AI领域的一项关键技术演进，长窗口模型能帮你一次性吃透几十本专业教材，未来的学习和研究将变得更加高效便捷。"
+      "developer": "这是微型工具商业化的范本，通过补全系统交互痛点，无需大开发量即可精准解决专业软件用户的效率瓶颈。",
+      "creator": "这是一款极具话题性的办公提效神器，非常适合制作成演示操作对比视频，向粉丝展示如何通过自定义手势打造极致生产力。"
+    },
+    "persona_labels": [
+      "程序员",
+      "内容创作者"
+    ]
+  },
+  {
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "source": "OpenAI Blog",
+    "summary_raw": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "score": 0,
+    "fetched_at": "2026-12-04T00:16:29.418728",
+    "summary_zh": "OpenAI发布了关于人工智能对齐度评估的方法论，详细阐述了静态评估、训练及部署监控以及对抗性审计这三种核心手段。这些方法不仅明确了现有技术在确保AI安全性方面的检测能力，也揭示了当前评估体系在应对复杂风险时的局限性，对理解大模型安全监管具有重要参考价值。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "大模型监管政策正趋向透明，利用这套评估标准提前进行合规审计，能让你在未来面对AI准入审查时掌握主动权。",
+      "developer": "这是OpenAI公开的防御技术手册，研究其中的对抗性审计方法，能帮你为自己的AI模型建立更稳健的安全防御边界。"
     },
     "persona_labels": [
       "创业者",
-      "程序员",
+      "程序员"
+    ]
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "source": "OpenAI Blog",
+    "summary_raw": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "score": 0,
+    "fetched_at": "2026-12-04T00:16:29.418743",
+    "summary_zh": "Intuit与OpenAI合作开发了名为NightFalcon的AI安全平台，旨在通过结合商业语境与大模型能力，实现复杂工作流中安全调查与修复过程的自动化。此举标志着企业级安全防御正从传统的规则匹配转向由AI驱动的智能化响应，显著提升了处理复杂网络攻击的效率与准确性。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "企业安全正走向自动化，你需要重新评估公司内部处理复杂业务流程时的风险防御成本和效率。",
+      "developer": "这种将AI大模型嵌入安全工作流的趋势，预示着未来安全运维将更依赖自然语言驱动的智能响应系统。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
+    ]
+  },
+  {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "source": "OpenAI Blog",
+    "summary_raw": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "score": 0,
+    "fetched_at": "2026-12-04T00:16:29.418746",
+    "summary_zh": "知名律所Pillsbury正着手重构其法律知识库的访问机制，利用AI技术辅助律师高效调用历史案件资料。此举旨在通过AI提升法律工作的检索效率，同时确保核心法律判断依然由人类专家把控。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "传统行业的专业服务正通过AI实现流程重塑，这对提升团队人效、构建企业私有知识资产库极具参考意义。",
+      "developer": "这是RAG技术在法律垂直领域的落地范例，开发者可关注如何平衡检索系统的高效与法律合规性的边界。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
+    ]
+  },
+  {
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "source": "TechCrunch AI",
+    "summary_raw": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "score": 0,
+    "fetched_at": "2026-12-04T00:16:29.768112",
+    "summary_zh": "美国参议员伊丽莎白·沃伦指控英伟达CEO黄仁勋在国会作证时撒谎，并表示将推动将其转交司法部进行刑事调查。此举标志着政界对大型科技公司高管在听证会陈述真实性的监管压力日益增大，可能会给英伟达带来严重的法律与声誉风险。",
+    "personas": [
+      "founder",
+      "creator"
+    ],
+    "takeaways": {
+      "founder": "科技巨头正面临前所未有的监管压力，战略规划中需把合规风险作为决策核心，防止因监管突袭引发的股价及信誉崩盘。",
+      "creator": "此事件是极佳的短视频切入点，可围绕“监管围猎科技大佬”的话题，深挖科技资本与政府权力之间的激烈博弈。"
+    },
+    "persona_labels": [
+      "创业者",
+      "内容创作者"
+    ]
+  },
+  {
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "source": "TechCrunch AI",
+    "summary_raw": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "score": 0,
+    "fetched_at": "2026-12-04T00:16:29.768120",
+    "summary_zh": "以Google支持的Emergent和硅谷初创公司Replit为代表的“Vibe-coding”平台，正尝试将Google Ads整合至AI编程工具中，旨在通过广告投放帮助用户实现商业增长。这一举措标志着AI编程工具开始从单纯的辅助开发转向商业化赋能，但同时也引发了行业对平台充斥垃圾广告内容的担忧。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "AI编程工具正从单纯的辅助转向商业化闭环，你不仅能用它写代码，未来甚至能直接通过嵌入广告变现。",
+      "developer": "警惕开发环境的恶化，未来你在AI工具里敲代码时，可能会频繁被植入的广告干扰，这对工具选型是新挑战。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
+    ]
+  },
+  {
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "source": "TechCrunch AI",
+    "summary_raw": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "score": 0,
+    "fetched_at": "2026-12-04T00:16:29.768122",
+    "summary_zh": "尽管市场对英伟达的未来表现存疑，但作为AI算力市场核心风向标的GPU租赁价格目前保持稳定。这一指标未出现激增或跳水，表明AI算力供需关系尚处于平衡状态，是评估AI产业发展态势的关键信号。",
+    "personas": [
+      "founder",
+      "student"
+    ],
+    "takeaways": {
+      "founder": "算力租赁价格平稳说明市场需求依旧旺盛，企业现阶段无需过分担忧AI基建泡沫，可继续根据业务需求布局算力资源。",
+      "student": "通过观察GPU租金价格，你能更直观地判断AI行业的繁荣程度，这是理解当前算力供需大背景最务实的一个参考指标。"
+    },
+    "persona_labels": [
+      "创业者",
       "学生"
     ]
   },
   {
-    "title": "Show HN: Flat fee inference limited by speed, not tokens",
-    "url": "https://wideband.dev/app?promo=HACKERNEWS",
-    "source": "Hacker News",
-    "summary_raw": "",
-    "score": 29,
-    "fetched_at": "2026-12-02T20:40:35.979965",
-    "summary_zh": "有开发者推出了一项基于固定费率的AI推理服务，收费标准不再挂钩Token消耗量，而是取决于推理速度。这一模式打破了传统的按量计费逻辑，为AI应用开发提供了更可预测的成本模型，是探索大模型商业化变现的新尝试。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "告别不可控的账单，这种按速度定价的模式让你的AI应用成本更透明，能帮你更稳健地规划长期业务ROI。",
-      "developer": "这是优化成本的新思路，你可以根据应用对响应速度的敏感度，重新评估模型部署策略，不必再死盯着Token数抠预算。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "The demand for frontier intelligence",
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "source": "OpenAI Blog",
-    "summary_raw": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-    "score": 0,
-    "fetched_at": "2026-12-02T20:40:36.472368",
-    "summary_zh": "OpenAI经济研究团队最新报告显示，企业对前沿推理模型的应用需求正显著增长，且不同岗位与业务场景下的使用偏好呈现差异化趋势。这项研究揭示了先进AI如何深入企业生产力核心，为理解人工智能在商业领域的落地规模与演进方向提供了重要参考。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "别只盯着大模型跑分，企业内部对推理深度有实打实的需求，你应该评估自家产品如何利用AI解决复杂业务痛点。",
-      "developer": "市场风向正从通用对话转向任务驱动，利用API开发高逻辑、定制化的推理型应用是接下来的高薪增长点。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Bringing dots to more people in ChatGPT",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "source": "OpenAI Blog",
-    "summary_raw": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "score": 0,
-    "fetched_at": "2026-12-02T20:40:36.472382",
-    "summary_zh": "OpenAI 面向全球 ChatGPT Plus 用户正式推出“Dots”功能。这一具备主动性的智能助手能够跨应用协作处理各类日常任务，标志着 ChatGPT 正从单纯的对话工具向深度集成工作流的生产力助手进阶。",
-    "personas": [
-      "founder",
-      "developer",
-      "creator"
-    ],
-    "takeaways": {
-      "founder": "AI正从对话聊天转向主动执行，你需要重新审视业务流程中哪些环节会被AI自动接管。",
-      "developer": "ChatGPT开始具备跨应用操作能力，这意味着未来的开发重心将从API调用转向AI Agent的工作流生态建设。",
-      "creator": "AI主动处理任务的视频内容自带话题度，展示它如何像真人助理一样跨软件工作非常吸粉。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员",
-      "内容创作者"
-    ]
-  },
-  {
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "url": "https://openai.com/index/openai-aws-reinvent-2026",
-    "source": "OpenAI Blog",
-    "summary_raw": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-    "score": 0,
-    "fetched_at": "2026-12-02T20:40:36.472385",
-    "summary_zh": "OpenAI 与亚马逊云科技（AWS）宣布扩大合作伙伴关系，双方将重点协作帮助企业强化网络安全防御并加速 AI 技术的落地应用。此次合作进一步整合了领先的 AI 模型与基础设施，标志着 AI 在企业级生产环境中的部署迈向深度融合的新阶段。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "企业部署AI更稳了，以后利用云端现成的安全合规工具，能帮你大幅降低把AI落地到业务中的风险门槛。",
-      "developer": "AWS与OpenAI底层打通得更深了，未来在企业级项目中调用模型将更稳定，也更容易通过云平台构建安全防护闭环。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "source": "TechCrunch AI",
-    "summary_raw": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
-    "score": 0,
-    "fetched_at": "2026-12-02T20:40:36.812230",
-    "summary_zh": "AI搜索初创公司Perplexity近期成功防御了一场自动化AI黑客攻击，攻击者利用开源工具Cairn试图窃取系统令牌。此事件凸显了AI平台在快速发展的同时，正面临自动化攻击带来的新型安全挑战，网络安全防护已成为大模型应用的关键命题。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "AI产品上线必须同步部署高强度的防御机制，否则被窃取核心数据不仅是技术失误，更会直接威胁商业命脉。",
-      "developer": "大模型应用开发不再只是模型调用，防范提示词注入和API令牌窃取已成为必须掌握的防御工程硬技能。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "source": "TechCrunch AI",
-    "summary_raw": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-    "score": 0,
-    "fetched_at": "2026-12-02T20:40:36.812239",
-    "summary_zh": "Sonar首席执行官Tariq Shaukat表示，AI软件工厂目前仍无法脱离人工干预。尽管AI辅助编码技术在进步，但人类在确保代码环境准确性与上下文信息完整性方面依然发挥着不可替代的关键作用。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "别指望AI能直接替代整个研发团队，现阶段应把AI定位为提效工具，而非降低人力支出的终极方案。",
-      "developer": "不要盲目依赖AI生成的代码，你需要把更多精力花在把控架构和逻辑验证上，这是你目前难以被取代的核心价值。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-    "source": "TechCrunch AI",
-    "summary_raw": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-    "score": 0,
-    "fetched_at": "2026-12-02T20:40:36.812242",
-    "summary_zh": "英伟达CEO黄仁勋在长达12小时的闭门听证会上承认，公司曾存在向中国输送芯片的行为。此外，黄仁勋还透露万斯（JD Vance）曾向英伟达董事会施压，要求恢复其职务，此举引发了对科技巨头政商关系的广泛关注。",
-    "personas": [
-      "founder",
-      "creator"
-    ],
-    "takeaways": {
-      "founder": "地缘政治与合规成本已成为企业决策的核心变量，战略规划必须考虑政策波动的极端风险。",
-      "creator": "这起涉及芯片禁运与权力博弈的听证会内幕，是极具话题性的科技圈深度八卦，适合制作深度解读短视频。"
-    },
-    "persona_labels": [
-      "创业者",
-      "内容创作者"
-    ]
-  },
-  {
-    "title": "How agents are reshaping software engineering",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
     "source": "Google AI Blog",
-    "summary_raw": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+    "summary_raw": "Mid-conversation instruction and tool changes preview",
     "score": 0,
-    "fetched_at": "2026-12-02T20:40:37.058060",
-    "summary_zh": "AI智能体正在改变软件工程的范式，通过自动化代码生成、调试和系统架构设计，大幅提升开发效率。随着Google Antigravity负责人Varun Mohan等技术领袖的推动，软件开发正从“人工编写”转向“人机协作”，这对提升工程产出质量与行业生产力具有重要意义。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "开发成本将迎来断崖式下跌，你需要重新评估研发团队规模，并在商业模式中利用AI智能体实现降本增效。",
-      "developer": "单人闭环完成复杂工程已成可能，建议尽早掌握智能体调优，否则未来将面临被熟练使用AI的同行取代的风险。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "source": "Google AI Blog",
-    "summary_raw": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\" />Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-    "score": 0,
-    "fetched_at": "2026-12-02T20:40:37.058069",
-    "summary_zh": "Google 宣布推出一项全新的控制设置，允许用户在保留搜索、地图及购物历史记录的同时，选择拒绝将这些数据用于 AI 模型训练。此举强化了用户对个人隐私的掌控权，标志着科技巨头在平衡 AI 模型研发与数据隐私合规方面迈出了重要一步。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "数据合规红线已划定，未来模型训练需更透明，你需要尽早建立合规的数据获取机制以应对监管压力。",
-      "developer": "大厂开始通过API或设置提供训练数据开关，开发应用时应优先考虑隐私保护架构，以符合日益严格的用户授权逻辑。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "source": "Google AI Blog",
-    "summary_raw": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\" />Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-    "score": 0,
-    "fetched_at": "2026-12-02T20:40:37.058071",
-    "summary_zh": "金州勇士队宣布与Google Gemini达成合作，将通过AI技术优化球队业务运营，并为勇士队、Valkyries队及大通中心的球迷提供定制化体验。此举标志着AI技术正深入职业体育的核心管理与互动领域，不仅有望提升赛事服务的智能化水平，也为体育产业的数字化转型树立了新标杆。",
-    "personas": [
-      "founder",
-      "creator"
-    ],
-    "takeaways": {
-      "founder": "体育产业正大规模引入AI降本增效，这预示着垂直行业的数字化运营与个性化服务将成为新的商业增长点。",
-      "creator": "顶级职业球队与AI巨头联手是极佳的科技民生选题，可从球迷体验变革的角度切入，制作高关注度的科技体育内容。"
-    },
-    "persona_labels": [
-      "创业者",
-      "内容创作者"
-    ]
-  },
-  {
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "url": "https://huggingface.co/blog/allenai/molmoweb2",
-    "source": "Hugging Face Blog",
-    "summary_raw": "",
-    "score": 0,
-    "fetched_at": "2026-12-02T20:40:37.301682",
-    "summary_zh": "AI 实验室 Allen Institute for AI 推出了 MolmoWeb 2，这是一款利用强化学习训练的开源视觉网页智能体。该模型在处理复杂网页交互和理解视觉信息方面表现卓越，旨在为开发者提供更高效、更具落地能力的开源自动化导航方案。",
+    "fetched_at": "2026-12-04T00:16:30.133985",
+    "summary_zh": "Google 在 Gemini API 中引入了对话中指令与工具变更功能（预览版）。此更新允许开发者在会话进行过程中动态调整模型指令或工具集，无需重启对话即可灵活应对任务变化，显著提升了复杂交互场景下的开发效率。",
     "personas": [
       "developer",
       "founder"
     ],
     "takeaways": {
-      "developer": "这是目前最强的开源网页自动化方案，你可以直接调用它来替代繁琐的爬虫脚本，实现更智能的网页交互任务。",
-      "founder": "网页自动化门槛大幅降低，这意味着你能以极低成本构建自动化业务流程，极大地优化企业内部运营和获客效率。"
+      "developer": "以后写复杂AI应用不必再反复重置会话，能实时动态调整功能，大幅降低了处理复杂逻辑的代码冗余度。",
+      "founder": "这项更新能让你们的AI产品交互更自然流畅，大幅提升用户在处理长任务时的体验，是打造高留存应用的核心利器。"
     },
     "persona_labels": [
       "程序员",
       "创业者"
+    ]
+  },
+  {
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "source": "Google AI Blog",
+    "summary_raw": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+    "score": 0,
+    "fetched_at": "2026-12-04T00:16:30.133995",
+    "summary_zh": "2026年11月，AI领域迎来多项技术更新与产品发布，涵盖了图像处理及多项前沿应用功能的迭代。此次更新展示了AI在视觉交互与处理效率上的显著提升，反映了行业在推动大模型落地应用方面的最新进展。",
+    "personas": [
+      "founder",
+      "student"
+    ],
+    "takeaways": {
+      "founder": "视觉处理效率的提升预示着AI应用进入精细化落地阶段，你可以关注如何利用这些新工具降低业务成本。",
+      "student": "AI正在从单纯的文字对话向视觉交互演进，这是了解大模型如何赋能实际应用的最佳观察窗口。"
+    },
+    "persona_labels": [
+      "创业者",
+      "学生"
+    ]
+  },
+  {
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "source": "Google AI Blog",
+    "summary_raw": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+    "score": 0,
+    "fetched_at": "2026-12-04T00:16:30.133997",
+    "summary_zh": "Google 近期发布了三项利用 Gemini 处理假日需求的新趋势，涵盖了礼品选购、烹饪建议及旅行规划场景。通过提供特定的提示词（prompts），用户能更高效地利用生成式 AI 优化节假日的生活与筹备工作。",
+    "personas": [
+      "creator",
+      "student"
+    ],
+    "takeaways": {
+      "creator": "这些节日场景提示词是极好的内容素材，你可以直接演示AI如何一键搞定策划，轻松制作出吸睛的种草视频。",
+      "student": "了解AI不仅能聊天，还能深度介入生活决策，这对你理解生成式AI在垂直场景的实用价值非常有启发意义。"
+    },
+    "persona_labels": [
+      "内容创作者",
+      "学生"
+    ]
+  },
+  {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "source": "Hugging Face Blog",
+    "summary_raw": "",
+    "score": 0,
+    "fetched_at": "2026-12-04T00:16:30.346319",
+    "summary_zh": "艾伦人工智能研究所（AI2）发布了开源视觉语言模型 Molmo 3，该模型首次在开源架构中实现了对 3D 空间理解与定位的能力。这一进展弥补了当前开源模型在处理三维场景时的短板，为机器人导航、空间交互等需要深度感知技术的应用开发提供了重要支持。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "这是机器人和AR领域的新机会，开源模型降低了处理三维空间场景的开发门槛，值得布局相关商业化应用。",
+      "developer": "该模型补齐了三维空间理解的短板，你可以将其集成到机器人导航或空间交互项目中，直接调用这一强大视觉能力。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
+    ]
+  },
+  {
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "source": "Hugging Face Blog",
+    "summary_raw": "",
+    "score": 0,
+    "fetched_at": "2026-12-04T00:16:30.346333",
+    "summary_zh": "研究人员推出了VisionPsy2，这是一款参数量低于10亿的超轻量级视觉语言模型。该模型在边缘设备上表现出卓越的推理性能，展示了通过高压缩架构实现高效多模态交互的潜力，为终端AI应用开辟了新路径。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "设备端AI将摆脱对云端的依赖，你可以考虑在低成本硬件上部署即时视觉分析，极大降低软硬件结合产品的运营成本。",
+      "developer": "这款超轻模型证明了性能仍有压榨空间，你可以尝试将其集成到移动端App中，实现无需联网的实时图像理解功能。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
     ]
   },
   {
@@ -287,36 +302,15 @@
     "source": "Hugging Face Blog",
     "summary_raw": "",
     "score": 0,
-    "fetched_at": "2026-12-02T20:40:37.301694",
-    "summary_zh": "EVA-Bench 基准测试已完成多语言升级，通过测评大模型在多种语言环境下的表现，填补了以往仅关注英语能力所带来的评估盲区。该升级不仅揭示了模型在跨语言任务中的真实性能差异，也为开发者评估全球化人工智能应用提供了更精准的量化标准。",
+    "fetched_at": "2026-12-04T00:16:30.346336",
+    "summary_zh": "EVA-Bench 已正式扩展至多语言评测，旨在揭示大型语言模型在非英语任务中的真实能力表现。此举填补了当前模型评估中单一语言维度的缺失，为衡量 AI 在跨语言环境下的综合表现提供了更客观的行业标杆。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "在规划全球化产品时，别只盯着英文跑分，这个测试能帮你避开模型在多语言环境下的真实落地坑。",
-      "developer": "在做LLM跨语言适配时，可以参考这个基准测试，更客观地评估模型在非英语任务上的技术底子。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "source": "Hugging Face Blog",
-    "summary_raw": "",
-    "score": 0,
-    "fetched_at": "2026-12-02T20:40:37.301697",
-    "summary_zh": "CUGA团队通过开发名为VAKRA的配置管理工具，成功将复杂的工程流程转化为可配置的模块化任务。这一实践展示了通过代码配置驱动工程化流程的潜力，为提升大型软件开发效率与标准化水平提供了新思路。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "你可以借鉴这种模块化思维，通过标准化配置流程来降低人力成本，从而快速复制并规模化你的业务工程体系。",
-      "developer": "尝试把重复的开发流程变成可复用的配置模块，能帮你告别低效搬砖，通过这种自动化思路提升大型项目的交付质量。"
+      "founder": "别盲信大模型跑分，评估全球化产品时需关注非英语表现，以防在海外市场落地时模型表现“水土不服”。",
+      "developer": "在选择多语言模型时，可参考该基准的跨语言测试结果，避开“伪多语”模型，确保应用在不同语言环境下的输出稳定性。"
     },
     "persona_labels": [
       "创业者",
