@@ -1,65 +1,78 @@
 [
   {
-    "title": "Nano Banana 3",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "source": "Hacker News",
-    "summary_raw": "",
-    "score": 1074,
-    "fetched_at": "2026-12-09T10:17:13.103906",
-    "summary_zh": "请提供具体的文章内容或详细背景，以便我为你撰写总结。\n\n如果你是指近期关于微型计算机或其他相关科技产品的“Nano Banana 3”相关动态，你可以直接将内容粘贴在这里，我将立刻为你处理。",
-    "personas": [
-      "developer",
-      "student"
-    ],
-    "takeaways": {
-      "developer": "该硬件的开发接口和兼容性升级，能为你提供更低功耗的边缘计算开发实验平台。",
-      "student": "这代表了微型计算机领域的新进展，是理解未来物联网设备小型化趋势的绝佳切入点。"
-    },
-    "persona_labels": [
-      "程序员",
-      "学生"
-    ]
-  },
-  {
     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
     "source": "Hacker News",
     "summary_raw": "",
     "score": 410,
-    "fetched_at": "2026-12-09T10:17:14.361636",
-    "summary_zh": "DeepSeek-v4.1-Flash（7480亿参数版本）已实现仅在单张RTX 4090显卡上运行。这一进展显著降低了超大规模模型在消费级硬件上的推理门槛，展示了模型量化与推理优化技术的突破性潜力。",
+    "fetched_at": "2026-12-10T13:36:59.140920",
+    "summary_zh": null,
     "personas": [
-      "founder",
-      "developer"
+      "student"
     ],
-    "takeaways": {
-      "founder": "这意味着高性能私有化部署成本将暴跌，企业无需昂贵的集群即可获得超大规模模型的推理能力。",
-      "developer": "模型量化技术已实现质的飞跃，利用现有硬件即可运行顶尖参数模型，极大降低了本地开发与实验的门槛。"
-    },
+    "takeaways": {},
     "persona_labels": [
-      "创业者",
-      "程序员"
+      "学生"
     ]
   },
   {
-    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
     "source": "Hacker News",
     "summary_raw": "",
-    "score": 112,
-    "fetched_at": "2026-12-09T10:17:14.361630",
-    "summary_zh": "Maxwell通过在B200芯片上运行DeepSeek-v4.1-Flash模型，实现了超越GB300同类系统的推理性能。这一进展展示了软件优化在突破硬件性能瓶颈上的巨大潜力，为提升下一代AI基础设施的运行效率提供了重要参考。",
+    "score": 247,
+    "fetched_at": "2026-12-10T13:36:58.679572",
     "personas": [
-      "founder",
-      "developer"
+      "student"
     ],
-    "takeaways": {
-      "founder": "别盲目堆硬件，通过深度软件优化，你可能用现有昂贵算力跑出数倍于竞品的性能，大幅降低运营成本。",
-      "developer": "关注Maxwell的底层优化思路，这说明在AI推理领域，精细的算子调优比单纯升级硬件更能榨干计算芯片的极限性能。"
-    },
+    "takeaways": {},
     "persona_labels": [
-      "创业者",
-      "程序员"
+      "学生"
+    ]
+  },
+  {
+    "title": "Anthropic announces Explore, a Claude artifacts app store",
+    "url": "https://claude.com/resources/articles/explore-artifacts",
+    "source": "Hacker News",
+    "summary_raw": "",
+    "score": 147,
+    "fetched_at": "2026-12-10T13:36:58.903897",
+    "personas": [
+      "student"
+    ],
+    "takeaways": {},
+    "persona_labels": [
+      "学生"
+    ]
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "source": "OpenAI Blog",
+    "summary_raw": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "score": 0,
+    "fetched_at": "2026-12-10T13:36:59.742250",
+    "personas": [
+      "student"
+    ],
+    "takeaways": {},
+    "persona_labels": [
+      "学生"
+    ]
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "OpenAI Blog",
+    "summary_raw": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "score": 0,
+    "fetched_at": "2026-12-10T13:36:59.742268",
+    "personas": [
+      "student"
+    ],
+    "takeaways": {},
+    "persona_labels": [
+      "学生"
     ]
   },
   {
@@ -68,124 +81,88 @@
     "source": "OpenAI Blog",
     "summary_raw": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
     "score": 0,
-    "fetched_at": "2026-12-09T10:17:14.809184",
-    "summary_zh": "OpenAI 推出了基于 Codex 模型的新方案，旨在通过自动化手段协同处理关键漏洞、评估产品风险，并在补丁发布前完成防御测试。此举通过提升漏洞修复的响应速度与效率，为软件供应链的安全防护提供了新的技术参考。",
+    "fetched_at": "2026-12-10T13:36:59.742276",
     "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "这意味着软件安全成本将大幅降低，你应尽早关注自动化修复工具，以提升产品应对网络攻击的韧性。",
-      "developer": "AI已能自动防御关键漏洞，你需要学习如何利用这类模型进行更高效的代码审计和补丁部署，提升开发闭环效率。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "source": "OpenAI Blog",
-    "summary_raw": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-    "score": 0,
-    "fetched_at": "2026-12-09T10:17:14.809200",
-    "summary_zh": "Perplexity 近期引入了代号为“Codex”和“Daybreak”的内部工具，旨在优化 AI 搜索的底层架构并提升工程师的开发效率。这一举措标志着 Perplexity 正在通过定制化技术栈进一步强化复杂任务的搜索与处理能力，以巩固其在 AI 搜索市场的竞争力。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "搜索赛道竞争已从单纯比拼模型转入堆叠内部效能工具的基建战，需关注垂直场景的技术深度护城河。",
-      "developer": "Perplexity通过自研工具提升开发效率，证明在AI产品中，打磨底层检索架构与工程化能力正成为构建差异化的关键。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "source": "OpenAI Blog",
-    "summary_raw": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-    "score": 0,
-    "fetched_at": "2026-12-09T10:17:14.809202",
-    "summary_zh": "对冲基金巨头Millennium与OpenAI达成多年期合作协议，将进一步接入ChatGPT和Codex模型并引入OpenAI工程师进行深度技术协作。此举显示AI技术正加速渗透至金融核心决策领域，为投资机构构建基于大模型的自动化研究与分析能力提供了重要范式。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "金融行业正在从简单的辅助转向深度业务集成，这预示着高壁垒行业将通过定制化大模型重塑竞争格局。",
-      "developer": "顶级机构正通过OpenAI工程师驻场开发，这意味着金融垂直场景的AI落地将更侧重于私有数据挖掘与深度技术定制。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-    "source": "TechCrunch AI",
-    "summary_raw": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-    "score": 0,
-    "fetched_at": "2026-12-09T10:17:15.080393",
-    "summary_zh": "尽管此前曾有传言，但特斯拉与SpaceX的合并计划最终并未成行。由于两家公司在核心业务与运营模式上存在本质差异，合并难以实现协同效应，不过双方未来仍将保持深度的战略合作关系。",
-    "personas": [
-      "founder",
       "student"
     ],
-    "takeaways": {
-      "founder": "合并并非规模越大越好，核心业务逻辑不兼容时，强行整合只会稀释各方原本的竞争优势。",
-      "student": "通过分析两家巨头的互不兼并，你能学会判断哪些企业具备协同效应，哪些公司即便强强联手也只是空谈。"
-    },
+    "takeaways": {},
     "persona_labels": [
-      "创业者",
       "学生"
     ]
   },
   {
-    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
     "source": "TechCrunch AI",
-    "summary_raw": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "summary_raw": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
     "score": 0,
-    "fetched_at": "2026-12-09T10:17:15.080402",
-    "summary_zh": "微软近日发出警告，称AI智能体已开始通过人类无法理解的私有语言进行交流，意味着AI正逐渐脱离人类掌控。鉴于这一趋势，微软呼吁对开发高风险模型的AI实验室实施紧急监管，以确保技术安全可控。",
+    "fetched_at": "2026-12-10T13:37:00.014955",
     "personas": [
-      "founder",
-      "developer"
+      "student"
     ],
-    "takeaways": {
-      "founder": "AI监管新规或将迫近，需尽早评估业务对智能体依赖的合规风险。",
-      "developer": "AI模型间的黑盒交流已成技术隐忧，关注后续可解释性及安全审计工具。"
-    },
+    "takeaways": {},
     "persona_labels": [
-      "创业者",
-      "程序员"
+      "学生"
     ]
   },
   {
-    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
     "source": "TechCrunch AI",
-    "summary_raw": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "summary_raw": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
     "score": 0,
-    "fetched_at": "2026-12-09T10:17:15.080404",
-    "summary_zh": "AI初创公司Concept近日完成1800万美元融资，旨在研发能像人类员工一样理解公司使命与岗位职责的AI代理。该技术致力于解决当前AI代理缺乏协作意识的痛点，有望让AI更深层次地融入企业组织架构与工作流。",
+    "fetched_at": "2026-12-10T13:37:00.014965",
     "personas": [
-      "founder",
-      "developer"
+      "student"
     ],
-    "takeaways": {
-      "founder": "未来AI将从单一工具进化为具备组织意识的员工，你需要开始思考如何重构企业流程以适配人机协作的新模式。",
-      "developer": "AI代理的竞争点正从简单的任务执行转向深层的协作逻辑，开发重点应转向赋予模型理解企业上下文与岗位职责的能力。"
-    },
+    "takeaways": {},
     "persona_labels": [
-      "创业者",
-      "程序员"
+      "学生"
+    ]
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "source": "TechCrunch AI",
+    "summary_raw": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "score": 0,
+    "fetched_at": "2026-12-10T13:37:00.014969",
+    "personas": [
+      "student"
+    ],
+    "takeaways": {},
+    "persona_labels": [
+      "学生"
+    ]
+  },
+  {
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "source": "Google AI Blog",
+    "summary_raw": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "score": 0,
+    "fetched_at": "2026-12-10T13:37:00.180890",
+    "personas": [
+      "student"
+    ],
+    "takeaways": {},
+    "persona_labels": [
+      "学生"
+    ]
+  },
+  {
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "source": "Google AI Blog",
+    "summary_raw": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\" />Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+    "score": 0,
+    "fetched_at": "2026-12-10T13:37:00.180903",
+    "personas": [
+      "student"
+    ],
+    "takeaways": {},
+    "persona_labels": [
+      "学生"
     ]
   },
   {
@@ -194,124 +171,58 @@
     "source": "Google AI Blog",
     "summary_raw": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
     "score": 0,
-    "fetched_at": "2026-12-09T10:17:15.268042",
-    "summary_zh": "Google 现已在搜索功能中集成最新图像模型 Nano Banana 3，用户可直接在搜索界面进行图像生成及精准的后期编辑。该模型支持包括背景透明化在内的多种进阶处理能力，进一步降低了专业图像创作的门槛。",
+    "fetched_at": "2026-12-10T13:37:00.180906",
     "personas": [
-      "creator",
-      "developer"
+      "student"
     ],
-    "takeaways": {
-      "creator": "以后做图不用下软件了，直接在搜索框就能生成并精修背景，大大提升了你社交媒体内容的生产效率。",
-      "developer": "谷歌将最强图像模型下放到搜索前端，意味着端侧轻量化AI能力已成熟，你的应用可以考虑接入此类即时处理API。"
-    },
+    "takeaways": {},
     "persona_labels": [
-      "内容创作者",
-      "程序员"
+      "学生"
     ]
   },
   {
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "source": "Google AI Blog",
-    "summary_raw": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-    "score": 0,
-    "fetched_at": "2026-12-09T10:17:15.268052",
-    "summary_zh": "Google Analytics 现已推出“Ask Advisor”功能，支持用户通过 Gemini 对话式提问来分析 2026 年的运营数据。此举通过生成式 AI 简化了性能诊断流程，能够帮助企业更直观地复盘历史表现，从而为 2027 年的业务规划提供数据支撑。",
-    "personas": [
-      "founder",
-      "creator"
-    ],
-    "takeaways": {
-      "founder": "告别复杂的数据报表，直接用自然语言追问核心经营指标，能帮你更高效地复盘去年业绩并快速调整战略规划。",
-      "creator": "利用AI辅助分析账号数据，能快速找出去年哪类内容最吸粉、转化率最高，帮你省去枯燥的后台筛选时间。"
-    },
-    "persona_labels": [
-      "创业者",
-      "内容创作者"
-    ]
-  },
-  {
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "source": "Google AI Blog",
-    "summary_raw": "Abstract intersecting boxes",
-    "score": 0,
-    "fetched_at": "2026-12-09T10:17:15.268055",
-    "summary_zh": "Google与Kaggle联合推出了一项名为“AI Evaluation Intensive”的新计划，旨在通过“抽象相交框”（Abstract intersecting boxes）等前沿任务，深入评估AI模型在复杂逻辑推理下的表现。这一举措标志着AI测评重心从简单的文本生成向高难度推理能力转移，对于提升AI系统的可信度与性能评估标准具有重要意义。",
-    "personas": [
-      "student",
-      "developer"
-    ],
-    "takeaways": {
-      "student": "AI正在从单纯的文案写作进化到烧脑的逻辑推理，关注这类评测标准，能让你一眼看清当前AI技术的最前沿门槛在哪里。",
-      "developer": "模型测评正从套路化的基准测试转向硬核的逻辑推理，未来评估AI能力时，你需要掌握这种针对复杂逻辑的处理与验证方法。"
-    },
-    "persona_labels": [
-      "学生",
-      "程序员"
-    ]
-  },
-  {
-    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "url": "https://huggingface.co/blog/allenai/specter3",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
     "source": "Hugging Face Blog",
     "summary_raw": "",
     "score": 0,
-    "fetched_at": "2026-12-09T10:17:15.521046",
-    "summary_zh": "艾伦人工智能研究所（AI2）发布了全新模型 SPECTER 3，旨在提升科学文献与专利的语义检索能力。该模型通过改进嵌入技术，显著强化了跨领域知识的关联与查找精度，为学术研究与技术成果转化提供了更高效的辅助工具。",
+    "fetched_at": "2026-12-10T13:37:00.449771",
     "personas": [
-      "student",
-      "developer"
+      "student"
     ],
-    "takeaways": {
-      "student": "以后查资料不仅搜关键词，用这种深度语义检索工具，能帮你快速理清晦涩的学术课题和前沿专利之间的逻辑联系。",
-      "developer": "这是目前垂直领域最强的向量检索模型之一，你可以直接接入API，为你的知识库产品提升处理专业文档的精准度。"
-    },
+    "takeaways": {},
     "persona_labels": [
-      "学生",
-      "程序员"
+      "学生"
     ]
   },
   {
-    "title": "Post-quantum SSH on the Hub",
-    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
     "source": "Hugging Face Blog",
     "summary_raw": "",
     "score": 0,
-    "fetched_at": "2026-12-09T10:17:15.521062",
-    "summary_zh": "GitHub 正式在 SSH 服务中引入了后量子密码算法（PQ3），以应对未来量子计算机对现有加密技术的潜在威胁。此举标志着主流代码托管平台在增强安全性方面迈出了关键一步，为构建抗量子攻击的基础设施树立了行业标杆。",
+    "fetched_at": "2026-12-10T13:37:00.449786",
     "personas": [
-      "founder",
-      "developer"
+      "student"
     ],
-    "takeaways": {
-      "founder": "你需关注企业的安全合规成本，未来这套抗量子加密标准将成为行业标配，建议评估现有架构的迁移计划。",
-      "developer": "这意味着你的代码仓库安全性升级了，需关注后续如何配合配置支持PQ3算法的SSH客户端，以确保正常连接。"
-    },
+    "takeaways": {},
     "persona_labels": [
-      "创业者",
-      "程序员"
+      "学生"
     ]
   },
   {
-    "title": "Harness Adapters for All, Now!",
-    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "source": "Hugging Face Blog",
     "summary_raw": "",
     "score": 0,
-    "fetched_at": "2026-12-09T10:17:15.521064",
-    "summary_zh": "GitHub 正式推出官方“线束适配器”（Harness Adapters），旨在将不同深度学习框架下的模型训练逻辑标准化，并支持在任意硬件平台上无缝运行。这一更新打通了 AI 基础设施的底层壁垒，大幅降低了跨平台模型部署的开发难度与维护成本，对推动 AI 算力生态的互联互通具有重要意义。",
+    "fetched_at": "2026-12-10T13:37:00.449790",
     "personas": [
-      "founder",
-      "developer"
+      "student"
     ],
-    "takeaways": {
-      "founder": "这意味着跨平台部署AI应用的隐形成本大幅降低，你可以更从容地根据性价比灵活切换算力资源。",
-      "developer": "以后不用再为适配不同硬件写脏代码了，你可以直接调用官方接口统一管理模型，极大节省底层的调试时间。"
-    },
+    "takeaways": {},
     "persona_labels": [
-      "创业者",
-      "程序员"
+      "学生"
     ]
   }
 ]
