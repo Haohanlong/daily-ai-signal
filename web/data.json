@@ -1,19 +1,85 @@
 [
   {
-    "title": "DeepSeek weighs $250B IPO, filing by February",
-    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/",
     "source": "Hacker News",
     "summary_raw": "",
-    "score": 482,
-    "fetched_at": "2026-12-14T13:03:04.251842",
-    "summary_zh": "据知情人士透露，人工智能初创公司DeepSeek正计划进行首次公开募股（IPO），目标估值高达2500亿美元，并最快将于明年2月提交申请。作为当前AI领域的焦点企业，这一举动不仅标志着其融资规模的重大跃升，也显示出资本市场对高性能开源模型赛道的持续高涨热情。",
+    "score": 612,
+    "fetched_at": "2026-12-15T18:52:49.898730",
+    "summary_zh": "谷歌正式推出Gemini Agent，这是一款具备自主执行能力的AI智能体，能够模拟人类操作浏览器并跨应用完成复杂任务。该技术的发布标志着AI正从单纯的“内容生成”向“自主工作流处理”转型，是构建完全自动化数字助手的重要里程碑。",
+    "personas": [
+      "founder",
+      "developer",
+      "creator"
+    ],
+    "takeaways": {
+      "founder": "AI正从聊天转向直接替人干活，这意味着未来效率工具将重构，应重点布局自动化商业场景。",
+      "developer": "这意味着Agent架构开发门槛降低，需关注跨应用交互接口，抢先适应从API调用到任务流编排的范式。",
+      "creator": "AI能自动操作网页意味着选题库将迎来爆发，可尝试制作AI代劳复杂流程的测评类内容吸引流量。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员",
+      "内容创作者"
+    ]
+  },
+  {
+    "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+    "source": "Hacker News",
+    "summary_raw": "",
+    "score": 185,
+    "fetched_at": "2026-12-15T18:52:50.787227",
+    "summary_zh": "DeepSeek 近日发布了 v4.1 Flash 版本，但在用户使用一小时后出现了相关反馈与讨论。作为大模型领域的快速迭代产品，其在性能调优与高频使用场景下的表现值得持续关注。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "国内模型进入高频调优期，若你的业务依赖即时响应，可关注该版本在低成本与稳定性间的权衡表现。",
+      "developer": "该版本展现了高频调用下的性能挑战，建议在集成时进行压力测试，观察其在实际负载下的推理质量与延迟变化。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
+    ]
+  },
+  {
+    "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "source": "Hacker News",
+    "summary_raw": "",
+    "score": 79,
+    "fetched_at": "2026-12-15T18:52:49.053072",
+    "summary_zh": "ChatGPT宣布将“对话（Chat）”、“工作区（Work）”和“代码模型（Codex）”的各项使用限额进行整合。此举旨在简化用户对模型使用频率的理解与管理，标志着OpenAI正在通过统一的配额机制优化其产品的资源分配。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "各模块额度打通后，你的团队在使用插件或代码工具时将更灵活，建议重新评估公司的订阅成本及资源分配效率。",
+      "developer": "OpenAI取消了模块间的硬性隔离，未来调用接口时无需再因单一功能额度耗尽而焦虑，开发规划将更具弹性。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
+    ]
+  },
+  {
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI Blog",
+    "summary_raw": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "score": 0,
+    "fetched_at": "2026-12-15T18:52:51.254543",
+    "summary_zh": "Hemanth Asirvatham与Elliott Mokski探讨了在超级智能AI时代，人类判断力为何依然不可替代。尽管AI能力卓越，但获取高质量建议的决策成本决定了人类必须保留最终的判断空间，以应对复杂的现实风险。",
     "personas": [
       "founder",
       "creator"
     ],
     "takeaways": {
-      "founder": "开源模型也能撑起千亿市值，你需要重新审视开源策略在商业闭环与行业估值中的杠杆效应。",
-      "creator": "DeepSeek的超级估值是绝佳的行业流量密码，你可以以此为切入点分析国产AI如何重构全球技术竞争格局。"
+      "founder": "别被AI生成的高效决策误导，未来商业的核心竞争力是把好风控关，人类负责定战略基调，AI只负责执行细节。",
+      "creator": "这话题很适合做深度观点类视频，探讨在AI狂热中人们为何依然焦虑，核心论点在于‘算法无法替代人的社会责任感’。"
     },
     "persona_labels": [
       "创业者",
@@ -21,188 +87,41 @@
     ]
   },
   {
-    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-    "source": "Hacker News",
-    "summary_raw": "",
-    "score": 112,
-    "fetched_at": "2026-12-14T13:03:04.251847",
-    "summary_zh": "Maxwell团队通过优化技术，使DeepSeek-v4.1-Flash模型在NVIDIA B200 GPU上的运行速度超过了同规格的GB300系统。这一突破展示了算法优化能够显著突破硬件代际瓶颈，为大模型的高效部署提供了极具性价比的解决方案。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "通过软件优化就能大幅提升算力性价比，这意味着企业无需盲目追求顶级硬件，靠技术手段也能压低大模型部署成本。",
-      "developer": "该案例证明算法深度调优比单纯堆叠硬件更有效，你应该关注底层算子库优化，这在硬件资源受限时是核心竞争力。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-    "source": "Hacker News",
-    "summary_raw": "",
-    "score": 95,
-    "fetched_at": "2026-12-14T13:03:04.251820",
-    "summary_zh": "DeepSeek发布了最新模型版本v4.1-Flash-1214。此次更新进一步优化了推理速度与效能，为开发者提供更轻量且高效的大模型调用选择，在实时响应场景中具备极高的应用价值。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "调用成本和推理延迟大幅降低，现在你可以把AI功能平滑嵌入更多实时业务场景中，显著提升产品竞争力。",
-      "developer": "这个版本优化了推理速度，在开发对响应时间敏感的AI应用时，它能帮你省下不少计算资源并提升用户体验。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Introducing GPT‑6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
     "source": "OpenAI Blog",
-    "summary_raw": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "summary_raw": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
     "score": 0,
-    "fetched_at": "2026-12-14T13:03:04.981525",
-    "summary_zh": "OpenAI 发布了全新旗舰模型 GPT-6.3 Astra，旨在处理各类高难度复杂任务。作为该系列最新的性能标杆，其算力与处理能力的提升为专业级应用提供了更强支撑，值得开发者与行业关注。",
+    "fetched_at": "2026-12-15T18:52:51.254561",
+    "summary_zh": "2026年企业级AI应用规模翻倍，智能体（Agents）已在多个行业落地。这一趋势表明企业间利用AI技术的鸿沟正在迅速拉大，这也为企业在2027年布局智能化转型提出了紧迫挑战。",
     "personas": [
       "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "大模型迭代速度进一步加快，需重新评估现有AI业务的成本结构与护城河，避免因技术代差导致方案过时。",
-      "developer": "该模型性能上限更高，建议尽快接入API进行压力测试，尝试将此前无法处理的复杂逻辑交给新模型解决。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "source": "OpenAI Blog",
-    "summary_raw": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-    "score": 0,
-    "fetched_at": "2026-12-14T13:03:04.981537",
-    "summary_zh": "Mozilla 近期利用 AI 模型“GPT-6 Cyber”在三周内成功发现 146 个 Firefox 浏览器漏洞。这一成果展示了人工智能在自动化安全测试中的高效潜力，标志着大型语言模型在提升软件安全防御能力方面迈出了关键一步。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "安全审计成本将大幅下降，初创团队可利用此类AI自动化工具，以更低投入实现产品合规与安全加固。",
-      "developer": "AI辅助测试已成主流，开发者应开始尝试引入智能安全扫描工具，大幅减轻人工排查代码漏洞的繁琐工作。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Investing in San Francisco",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "source": "OpenAI Blog",
-    "summary_raw": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "score": 0,
-    "fetched_at": "2026-12-14T13:03:04.981541",
-    "summary_zh": "OpenAI宣布向旧金山住房加速基金提供最高1亿美元贷款，旨在推动当地停滞的房地产项目尽快开工。此举显示出科技巨头正通过资本介入，积极参与解决旧金山长期面临的住房短缺及城市发展瓶颈问题。",
-    "personas": [
-      "founder",
-      "creator"
-    ],
-    "takeaways": {
-      "founder": "OpenAI正尝试通过基建投资深度绑定地方政府，这种巨头介入城市治理的模式，或许是未来科技公司拓展护城河的新思路。",
-      "creator": "这不仅是科技新闻，更是社会议题。你可以从科技巨头能否拯救城市这一视角，探讨科技资本介入公共事务的争议性。"
-    },
-    "persona_labels": [
-      "创业者",
-      "内容创作者"
-    ]
-  },
-  {
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "source": "TechCrunch AI",
-    "summary_raw": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-    "score": 0,
-    "fetched_at": "2026-12-14T13:03:05.283979",
-    "summary_zh": "苹果计划在2027年iPhone发布20周年之际，推出一系列创新产品，其中包括备受期待的智能眼镜。此举不仅是该品牌的重要里程碑，更可能通过跨品类的硬件布局，引领下一轮消费电子市场的技术迭代。",
-    "personas": [
-      "founder",
-      "creator"
-    ],
-    "takeaways": {
-      "founder": "苹果正通过硬件生态闭环开启新一轮红利期，建议关注AR/VR相关供应链与交互创新的早期布局机会。",
-      "creator": "苹果的周年庆产品往往能引领全网话题，这类具备划时代意义的科技新品是未来两年极佳的科普与评测素材。"
-    },
-    "persona_labels": [
-      "创业者",
-      "内容创作者"
-    ]
-  },
-  {
-    "title": "Claude users’ biggest request is AI safety",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "source": "TechCrunch AI",
-    "summary_raw": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "score": 0,
-    "fetched_at": "2026-12-14T13:03:05.283987",
-    "summary_zh": "Anthropic近日对近50万名Claude及Claude Code用户展开调研，结果显示，“AI安全性”是用户目前最迫切的需求。这一反馈突显了在人工智能快速迭代的背景下，用户对技术可靠性与风险管控的关注已上升至核心地位。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "把安全合规作为核心卖点能显著提升信任感，未来企业级AI产品必须在防御机制上投入更多成本。",
-      "developer": "安全性将成为模型评估的关键指标，在构建应用时应优先集成防御与审计工具，以满足用户对可靠性的高要求。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-    "source": "TechCrunch AI",
-    "summary_raw": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "score": 0,
-    "fetched_at": "2026-12-14T13:03:05.283991",
-    "summary_zh": "近期网络上涌现大量关于“AI维京人”的短视频，这些内容不仅流于低质同质化，还因常与极右翼政治象征重叠而引发关注。这一现象揭示了AI生成内容如何被用于传播特定政治意识形态，并可能在网络空间中潜移默化地煽动舆论。",
-    "personas": [
-      "creator",
       "student"
     ],
     "takeaways": {
-      "creator": "注意这类利用算法偏好的争议性内容，虽然短期流量大，但极易触碰平台红线并损害个人IP的长久口碑。",
-      "student": "通过这一案例了解AI如何被用作舆论操纵工具，提升对信息流中同质化虚假信息的辨识力与批判性思维。"
+      "founder": "别再观望了，趁同行还没完全吃透智能体技术，现在布局能避免未来三年在效率和市场份额上彻底掉队。",
+      "student": "这就是未来五年的职场分水岭，了解智能体如何落地业务，能让你在简历中精准命中企业的紧迫用人需求。"
     },
     "persona_labels": [
-      "内容创作者",
+      "创业者",
       "学生"
     ]
   },
   {
-    "title": "New updates to SynthID Detector",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "source": "Google AI Blog",
-    "summary_raw": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\" />Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "source": "OpenAI Blog",
+    "summary_raw": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
     "score": 0,
-    "fetched_at": "2026-12-14T13:03:05.496491",
-    "summary_zh": "Google 升级了 SynthID 检测工具，使其能够识别 C2PA 内容凭证并推出了 Verify AI API。这一举措增强了 AI 生成内容的溯源与验证能力，旨在提升数字媒体在互联网生态中的透明度与真实性。",
+    "fetched_at": "2026-12-15T18:52:51.254564",
+    "summary_zh": "电商平台 Meesho 开发了一套基于 GPT-4.1 和 Codex SDK 的自动化代码审查系统，能够自动处理低风险的代码提交并标记高风险内容供人工审核。此举通过 AI 过滤冗余工作，显著提升了开发流程的自动化效率与工程团队的审核质量。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "行业将建立强制性的AI内容溯源标准，你需要尽早评估产品接入Verify API的必要性，以应对未来合规要求。",
-      "developer": "谷歌通过API开放了C2PA验证能力，你可以直接调用此接口构建应用，快速识别数字内容是否由AI生成或经过篡改。"
+      "founder": "参考Meesho经验，通过AI处理低价值的琐碎流程，能大幅降低人力损耗，让核心团队腾出精力攻坚高难度业务。",
+      "developer": "这种自动化代码审核方案能帮你过滤无效杂讯，你可以效仿该思路，用AI预检常规PR，从而专注解决复杂的逻辑架构问题。"
     },
     "persona_labels": [
       "创业者",
@@ -210,44 +129,41 @@
     ]
   },
   {
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "source": "Google AI Blog",
-    "summary_raw": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\" />Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "source": "TechCrunch AI",
+    "summary_raw": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
     "score": 0,
-    "fetched_at": "2026-12-14T13:03:05.496512",
-    "summary_zh": "Google Playground 已向全球 30 多个国家和地区开放，并新增支持 40 多种语言。该平台进一步降低了游戏开发门槛，让零基础用户也能通过浏览器直接构建并分享互动游戏，大幅提升了创意创作的普及度。",
+    "fetched_at": "2026-12-15T18:52:51.575724",
+    "summary_zh": "英伟达已暂停向中国市场供应多款AI芯片，尽管这些产品目前仍符合美国出口管制法规。此举反映出在地缘政治压力下，全球半导体供应链面临更复杂的不确定性，对中国AI算力市场的影响备受关注。",
     "personas": [
       "founder",
-      "creator",
-      "student"
+      "developer"
     ],
     "takeaways": {
-      "founder": "游戏开发门槛被彻底打平，你可以利用低成本快速验证互动营销方案或轻量级游戏产品。",
-      "creator": "无需编程基础就能在浏览器直接创作互动内容，这为你提供了快速产出高互动性素材的新途径。",
-      "student": "这是零门槛进入游戏开发领域的好机会，能让你更直观地理解互动设计的逻辑和基本流程。"
+      "founder": "算力成本可能短期暴涨，你需要重新评估供应链稳定性，并考虑备选国产算力方案来降低业务经营风险。",
+      "developer": "顶级训练集群的资源将更加稀缺，建议优化算法模型效率，或尝试适配国产芯片环境，提前规避未来算力受限风险。"
     },
     "persona_labels": [
       "创业者",
-      "内容创作者",
-      "学生"
+      "程序员"
     ]
   },
   {
-    "title": "Search Live adds new visual responses for your voice conversations.",
-    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "source": "Google AI Blog",
-    "summary_raw": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\" />Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "source": "TechCrunch AI",
+    "summary_raw": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
     "score": 0,
-    "fetched_at": "2026-12-14T13:03:05.496516",
-    "summary_zh": "Google Search Live 更新了语音对话功能，现在在用户进行语音搜索时，系统能够同步提供视觉化反馈。此举旨在提升人机交互的直观性，让用户在语音对话过程中也能快速通过画面获取更丰富的信息。",
+    "fetched_at": "2026-12-15T18:52:51.575731",
+    "summary_zh": "AI初创公司Freebuff近期完成1500万美元融资，计划通过广告模式支撑其免费AI工具的持续运营。该公司目前已拥有100万用户，年化营收达到750万美元，其商业模式在以订阅为主的AI市场中展现出独特的增长潜力。",
     "personas": [
       "founder",
       "creator"
     ],
     "takeaways": {
-      "founder": "语音交互正在从纯听觉向多模态进化，你需要考虑如何让你的产品在搜索场景中提供更直观的视觉反馈。",
-      "creator": "AI语音搜索变得更生动了，你可以利用这种交互变化做评测或演示，这类能实时视觉反馈的视频更容易在社交媒体走红。"
+      "founder": "在订阅制红海下，尝试以免费工具加广告变现的轻量化模式，或许能为你提供差异化的获客与增长思路。",
+      "creator": "这说明AI工具正从硬核付费转向大众消费，你可以拆解这种以量取胜的商业逻辑，制作成热门的商业案例分析视频。"
     },
     "persona_labels": [
       "创业者",
@@ -255,20 +171,20 @@
     ]
   },
   {
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "url": "https://huggingface.co/blog/training-swarms-part-2",
-    "source": "Hugging Face Blog",
-    "summary_raw": "",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "source": "TechCrunch AI",
+    "summary_raw": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
     "score": 0,
-    "fetched_at": "2026-12-14T13:03:05.920943",
-    "summary_zh": "这篇报道探讨了多智能体系统（Swarms）在协作中的利弊，分析了何时应允许AI集群通过共享信息进行交互。研究揭示了协作机制对解决复杂任务的影响，为优化大型语言模型群体的决策效率提供了重要参考。",
+    "fetched_at": "2026-12-15T18:52:51.575733",
+    "summary_zh": "英国竞争与市场管理局（CMA）已下令Meta必须允许第三方AI代理接入WhatsApp，以应对针对其封禁Instinct AI的调查。此举标志着监管机构对Meta在即时通讯领域的垄断行为加强干预，旨在防止其通过封锁竞争对手来巩固AI技术优势。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "别盲目堆叠AI数量，要根据业务任务的复杂程度，评估多智能体协作带来的算力损耗与决策质量提升是否匹配。",
-      "developer": "在构建多AI协作系统时，需针对任务场景设计信息交互协议，避免无效通信导致的干扰，从而提升整体执行效率。"
+      "founder": "Meta生态的封闭壁垒被打破，这意味着即时通讯领域将开放接口，你可以考虑将自家AI产品接入WhatsApp这一全球流量池。",
+      "developer": "监管强制要求WhatsApp开放第三方接入，未来可能会出现更多通用的AI代理开发标准，你可以提前关注相关API的合规与对接规范。"
     },
     "persona_labels": [
       "创业者",
@@ -276,20 +192,62 @@
     ]
   },
   {
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "url": "https://huggingface.co/blog/hf-s3ream",
-    "source": "Hugging Face Blog",
-    "summary_raw": "",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "source": "Google AI Blog",
+    "summary_raw": "a video showing the flow launch film",
     "score": 0,
-    "fetched_at": "2026-12-14T13:03:05.920954",
-    "summary_zh": "Amazon S3现已支持将PB级数据直接流式传输至Hugging Face存储桶，极大简化了大规模数据集的迁移流程。此举打通了云存储与AI训练平台间的高效通道，显著降低了处理超大规模模型训练数据的门槛与复杂性。",
+    "fetched_at": "2026-12-15T18:52:51.733670",
+    "summary_zh": "谷歌正式推出名为“Google Flow”的创意辅助智能体，通过视频演示展示了其在创意工作流中的协作能力。该产品的发布标志着谷歌进一步强化了生成式AI在专业创作领域的辅助效能，旨在为用户提供更具交互性和实用性的创作支持。",
+    "personas": [
+      "founder",
+      "creator"
+    ],
+    "takeaways": {
+      "founder": "谷歌正在将AI从简单的内容生成转化为全流程的生产力工具，你需要重新评估公司内部工作流的自动化潜力。",
+      "creator": "以后创意工作不再是单打独斗，你可以尝试利用这类智能体来串联复杂的创作步骤，大幅缩短从灵感到成片的周期。"
+    },
+    "persona_labels": [
+      "创业者",
+      "内容创作者"
+    ]
+  },
+  {
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "source": "Google AI Blog",
+    "summary_raw": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+    "score": 0,
+    "fetched_at": "2026-12-15T18:52:51.733678",
+    "summary_zh": "谷歌推出的 Gemini 4 模型正被应用于科学研究领域，通过强大的数据分析与处理能力显著缩短了科研周期的研发时间。这一进展不仅展示了人工智能在攻克复杂科学课题上的潜力，也标志着 AI 正成为推动科学发现的重要生产力工具。",
+    "personas": [
+      "founder",
+      "student"
+    ],
+    "takeaways": {
+      "founder": "AI已跨越聊天工具阶段，正转变为能直接产出科研成果的硬核生产力，这预示着垂直领域智能化研发将成为下一个蓝海。",
+      "student": "AI辅助科研正成为学术界新常态，掌握这种高效处理复杂数据与文献的工具，将极大提升你的学习与课题研究效率。"
+    },
+    "persona_labels": [
+      "创业者",
+      "学生"
+    ]
+  },
+  {
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "source": "Google AI Blog",
+    "summary_raw": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+    "score": 0,
+    "fetched_at": "2026-12-15T18:52:51.733680",
+    "summary_zh": "最新研究数据显示，科研人员正将AI广泛应用于数据处理、模型构建及实验模拟等核心环节，显著加速了科学发现的进程。这一趋势标志着人工智能已从辅助工具演变为驱动科研范式变革的关键力量，对未来学术创新和技术研发具有深远影响。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "降低了超大规模AI模型的训练基建成本，让你的团队能更快地从海量数据中训练出差异化模型。",
-      "developer": "无需再为PB级数据迁移手动编写脚本，直接调用云端流式传输接口即可高效完成数据集搬运任务。"
+      "founder": "AI驱动科研加速意味着技术商业化周期将大幅缩短，应关注如何利用AI工具提升研发效率以抢占市场先机。",
+      "developer": "AI在科研领域的应用已深入模型构建，未来不仅是调包，更需要掌握深度学习在特定领域建模的定制化能力。"
     },
     "persona_labels": [
       "创业者",
@@ -297,20 +255,62 @@
     ]
   },
   {
-    "title": "The Open Data Behind Nemotron Models",
-    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
     "source": "Hugging Face Blog",
     "summary_raw": "",
     "score": 0,
-    "fetched_at": "2026-12-14T13:03:05.920958",
-    "summary_zh": "NVIDIA正式发布了Nemotron系列模型的开放数据，涵盖了模型训练所使用的核心数据集、处理流程及评估方法。此举旨在提升大语言模型训练过程的透明度，为开发者复现高性能模型和优化数据质量提供重要参考。",
+    "fetched_at": "2026-12-15T18:52:51.965793",
+    "summary_zh": "NVIDIA与Kumo.AI合作发布了Tabular Language Prediction（TLP）模型，该模型使大语言模型能够直接处理和分析结构化表格数据。这一进展突破了AI在表格推理任务上的局限，极大提升了LLM在商业分析、数据预测等复杂场景下的应用能力。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "通过学习NVIDIA的数据处理逻辑，你可以大幅降低自研垂直领域模型时的试错成本，从而更高效地打造差异化产品。",
-      "developer": "你现在可以复现顶级模型的训练流程，通过对比NVIDIA的清洗标准来优化自己的数据集，从而显著提升模型的实际表现。"
+      "founder": "企业AI应用不再局限于文字对话，能直接深度分析内部报表，让你的数据资产变现能力大幅提升。",
+      "developer": "这项技术抹平了文本模型和结构化数据的鸿沟，以后处理表格无需复杂工程预处理，调API就能完成预测。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
+    ]
+  },
+  {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "source": "Hugging Face Blog",
+    "summary_raw": "",
+    "score": 0,
+    "fetched_at": "2026-12-15T18:52:51.965807",
+    "summary_zh": "研究人员通过英伟达Jetson边缘计算平台（仅8GB内存）成功驱动了一台实体机械臂，使其能够执行在虚拟仿真环境中习得的复杂任务。这一成果展示了具身智能在低算力硬件上的落地潜力，有望降低高性能机器人控制的门槛。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "机器人控制不再依赖昂贵的算力集群，这意味着你可以用更低成本的硬件开发具备智能操作能力的商用机器人。",
+      "developer": "这是具身智能领域的实用突破，你可以直接尝试在英伟达Jetson边缘设备上部署仿真训练模型，实现低成本的机器人控制。"
+    },
+    "persona_labels": [
+      "创业者",
+      "程序员"
+    ]
+  },
+  {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "source": "Hugging Face Blog",
+    "summary_raw": "",
+    "score": 0,
+    "fetched_at": "2026-12-15T18:52:51.965809",
+    "summary_zh": "研究人员发布了一系列旨在提升表格数据处理能力的基石模型，旨在解决传统模型在跨领域应用中泛化能力弱的问题。这一进展不仅能显著提高数据挖掘的自动化效率，更为表格分析从“特定任务建模”向“通用基石模型”的范式转型提供了重要参考。",
+    "personas": [
+      "founder",
+      "developer"
+    ],
+    "takeaways": {
+      "founder": "这意味着企业数据分析将摆脱定制化开发，通过通用模型直接挖掘业务洞察，大幅降低决策成本。",
+      "developer": "以后处理表格数据不用再从头训练模型，直接调用这些通用基石模型即可显著提升跨任务的分析准确率。"
     },
     "persona_labels": [
       "创业者",
