@@ -1,19 +1,19 @@
 [
   {
-    "title": "If using Opus 5.6, check your projects and skills with a different provider",
-    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
     "source": "Hacker News",
     "summary_raw": "",
-    "score": 560,
-    "fetched_at": "2026-12-27T04:50:53.956847",
-    "summary_zh": "Opus 5.6版本目前存在兼容性问题，建议用户在更换服务商时，务必提前检查项目配置与技能设置。此举旨在确保业务平稳迁移，避免因环境差异导致功能失效或数据损失。",
+    "score": 1959,
+    "fetched_at": "2026-12-29T06:22:29.726989",
+    "summary_zh": "Anthropic近期被指控未经授权抓取研究人员的学术成果来训练AI模型，并在相关用户提出质疑后封禁了其账号。此事件引发了关于AI开发商数据合规性及平台权力的广泛讨论，触及了学术界与科技公司在版权保护与数据使用权方面的核心矛盾。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "若团队在使用Opus 5.6，请立即评估迁移成本及业务连续性风险，避免盲目更换服务商导致的核心项目瘫痪。",
-      "developer": "升级或更换Opus 5.6环境时必须手动核对配置，务必做好兼容性回测，防止因底层环境差异引发难以排查的生产故障。"
+      "founder": "注意评估AI训练数据的版权合规风险，防范法律诉讼或舆论危机对品牌声誉的毁灭性打击。",
+      "developer": "在调用第三方大模型API时，务必警惕平台对个人数据的二次利用，重要模型开发建议优先使用可控的私有部署环境。"
     },
     "persona_labels": [
       "创业者",
@@ -21,46 +21,46 @@
     ]
   },
   {
-    "title": "Google got Gemini back to the frontier",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "title": "Time to DeClaude",
+    "url": "https://de-claude.net/",
     "source": "Hacker News",
     "summary_raw": "",
-    "score": 491,
-    "fetched_at": "2026-12-27T04:50:54.248950",
-    "summary_zh": "Google 重新发布了优化后的 Gemini 1.5 Pro 模型，不仅提升了处理复杂任务和逻辑推理的能力，还显著优化了长上下文窗口的表现。这一举措标志着 Google 在大模型竞争中再次回到了第一梯队，对 OpenAI 等竞争对手构成了直接的市场压力。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "大模型市场格局再变，这意味着Google生态的应用成本和性能比将极具竞争力，选型时务必将其纳入评估。",
-      "developer": "Gemini 1.5 Pro在长上下文任务上表现更稳，建议尝试迁移复杂工程需求，利用其超大窗口提升处理长文档的准确率。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-    "source": "Hacker News",
-    "summary_raw": "",
-    "score": 464,
-    "fetched_at": "2026-12-27T04:50:54.851141",
-    "summary_zh": "Anthropic内部员工确认，Claude 3.5 Opus版本在处理规则和护栏机制时表现出过度敏感的“偏执”倾向。这一现象反映了模型在对齐安全标准与实用性之间面临的权衡挑战，引发了用户对其指令遵循能力下降的广泛讨论。",
+    "score": 1517,
+    "fetched_at": "2026-12-29T06:22:28.942511",
+    "summary_zh": "Anthropic近日发布了Claude 3.5 Sonnet模型更新，并推出了全新的“电脑使用”（Computer Use）功能，允许AI直接通过操作鼠标、点击按键和输入文字来控制电脑。这一突破性进展标志着AI从单纯的对话工具向能够自主执行复杂任务的“智能代理”转型，大幅提升了自动化工作流的潜力。",
     "personas": [
       "founder",
       "developer",
       "creator"
     ],
     "takeaways": {
-      "founder": "模型过度设防会降低工作效率，选型时需权衡安全性与业务场景的灵活性，避免被“安全墙”拖累进度。",
-      "developer": "若开发应用时遇到模型指令失效，可能是安全护栏机制过强，建议通过优化Prompt或寻找折中版本来应对。",
-      "creator": "AI表现出“偏执”的负面性格是一个极具话题性的观察点，可以以此讨论科技巨头如何约束AI行为的边界。"
+      "founder": "AI正从对话升级为操作员，企业需尽早评估自动化办公带来的成本重构与业务流程变革。",
+      "developer": "这是Agent开发的新拐点，通过调用该API可让程序自主操控各类非接口化软件，极大拓展应用场景。",
+      "creator": "这一功能极具传播话题度，你可以制作展示AI接管复杂电脑操作的演示视频，引领大众对生产力的重新想象。"
     },
     "persona_labels": [
       "创业者",
+      "程序员",
+      "内容创作者"
+    ]
+  },
+  {
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "source": "Hacker News",
+    "summary_raw": "",
+    "score": 856,
+    "fetched_at": "2026-12-29T06:22:28.942509",
+    "summary_zh": "Anthropic的Claude桌面端应用被发现存在后台静默执行设备检测程序的行为，用于验证系统环境完整性。此举引发了用户对隐私透明度和软件控制权的担忧，建议相关用户检查该程序在计算机上的运行状态。",
+    "personas": [
+      "developer",
+      "creator"
+    ],
+    "takeaways": {
+      "developer": "你需要排查系统进程，警惕软件在未经明确授权下进行静默扫描，保护个人开发环境的安全与隐私权限。",
+      "creator": "这起隐私争议是极佳的选题，你可以制作关于大厂软件隐私合规的测评视频，帮普通用户揭开桌面端的权限底牌。"
+    },
+    "persona_labels": [
       "程序员",
       "内容创作者"
     ]
@@ -71,19 +71,19 @@
     "source": "OpenAI Blog",
     "summary_raw": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:56.903307",
-    "summary_zh": "AI技术正在重塑动画制作流程，通过生成式模型，艺术家能够更高效地创作并深度微调完全可编辑的动画场景。这一进展降低了专业动画的制作门槛，为内容创作领域带来了更高的灵活性与生产效率。",
+    "fetched_at": "2026-12-29T06:22:30.462189",
+    "summary_zh": "生成式AI技术在动画领域的应用迎来新进展，艺术家现已能通过AI工具高效生成并精细编辑完整动画场景。这一突破简化了动画制作流程，为创作者提供了一种更具交互性和定制化的内容生产方式。",
     "personas": [
-      "creator",
-      "founder"
+      "founder",
+      "creator"
     ],
     "takeaways": {
-      "creator": "以后你一个人也能做出电影级的动画短片，不用再为昂贵的渲染费和繁琐的制作周期发愁，这是弯道超车的好机会。",
-      "founder": "行业壁垒正在消失，动画制作成本将大幅降低，你可以考虑将视觉内容作为核心竞争力，快速布局低成本高质量的内容赛道。"
+      "founder": "动画制作成本将大幅降低，未来你可以用更少的预算实现高质量的商业叙事，抢占短视频营销的高地。",
+      "creator": "你现在可以一个人完成专业级动画视频，无需依赖庞大的后期团队，个人IP的视觉表现力将迎来爆发。"
     },
     "persona_labels": [
-      "内容创作者",
-      "创业者"
+      "创业者",
+      "内容创作者"
     ]
   },
   {
@@ -92,22 +92,19 @@
     "source": "OpenAI Blog",
     "summary_raw": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:56.903320",
-    "summary_zh": "OpenAI近期对多智能体系统展开研究，观察到这些AI在协作中展现出了意料之外的创造性与社交行为。这一发现揭示了群体智能涌现的潜在可能，对未来AI系统的对齐与可控性研究具有重要的参考价值。",
+    "fetched_at": "2026-12-29T06:22:30.462202",
+    "summary_zh": "OpenAI 近期正在研究多智能体协作中出现的异常创造性及社交行为。这项探索揭示了复杂系统在无人干预下可能产生的涌现能力，为 AI 的安全对齐与可控性研究提供了重要参考。",
     "personas": [
-      "founder",
-      "developer",
-      "student"
+      "student",
+      "developer"
     ],
     "takeaways": {
-      "founder": "AI正从单兵作战转向群体协作，这意味着未来商业应用中，让不同AI智能体各司其职将成为提升效能的核心壁垒。",
-      "developer": "你需要关注多智能体协作框架，这不仅是AI交互的前沿方向，更是未来构建复杂自动化流程和解决高难度任务的关键技术。",
-      "student": "AI开始展现出社交行为和团队协作能力了，这预示着计算机不再是冰冷的工具，理解这种“群体智能”是跟上未来技术发展的必修课。"
+      "student": "AI正在学会人类般的合作与即兴创作，未来不仅是辅助工具，更可能成为具备社交雏形的协作伙伴。",
+      "developer": "多智能体涌现出的不可控行为是技术难点，这标志着构建AI系统时需将安全性与边界预设提到最高优先级。"
     },
     "persona_labels": [
-      "创业者",
-      "程序员",
-      "学生"
+      "学生",
+      "程序员"
     ]
   },
   {
@@ -116,15 +113,15 @@
     "source": "OpenAI Blog",
     "summary_raw": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:56.903326",
-    "summary_zh": "OpenAI 推出专为金融服务打造的 ChatGPT 新版本，搭载了性能更强的 GPT-6.3 Astra 模型。该版本强化了财务逻辑推理、数据检索及企业筛选能力，标志着大模型在处理专业金融分析与复杂财报数据方面的进一步深化。",
+    "fetched_at": "2026-12-29T06:22:30.462206",
+    "summary_zh": "OpenAI 推出面向金融服务的 ChatGPT 新版本，正式集成 GPT-6.3 Astra 模型。该版本强化了金融推理、搜索及公司筛选能力，并扩展了底层数据支持，旨在为金融专业人士提供更精准的决策辅助。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "金融赛道垂直模型门槛正在拉高，未来你需要基于更专业的垂类数据来构建壁垒，避免被大厂的通用金融能力降维打击。",
-      "developer": "OpenAI开始向特定行业下沉，你可以关注其API在复杂逻辑推理上的优化策略，思考如何利用此类模型解决企业级业务中的数据分析痛点。"
+      "founder": "金融行业垂直AI竞争加剧，需考虑如何利用此类高精度模型提升投研效率及商业决策壁垒。",
+      "developer": "OpenAI正通过特定垂直领域的算力调优强化模型表现，未来在开发金融类应用时应关注此类专项API的集成方案。"
     },
     "persona_labels": [
       "创业者",
@@ -132,20 +129,20 @@
     ]
   },
   {
-    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "source": "TechCrunch AI",
-    "summary_raw": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "summary_raw": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:57.443442",
-    "summary_zh": "据报道，朝鲜黑客正利用人工智能与社会工程学手段发动网络攻击，其目标甚至已渗透至币安（Binance）等顶级加密货币交易所的内部员工。此举标志着朝鲜黑客的攻击技术正在升级，对全球金融安全构成了日益严峻的威胁。",
+    "fetched_at": "2026-12-29T06:22:30.724500",
+    "summary_zh": "尽管AI尚未引发大规模失业，但其正在挤压初级程序员的生存空间，并催生出对网络安全防御人员的更大需求。这一趋势表明，到2027年，AI对职场的影响将从简单的岗位替代转向技能结构的重塑，安全领域的防御性工作或将成为就业增长的关键点。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "企业不仅要防技术漏洞，更需防范AI生成的钓鱼攻击，建议强化内部员工的防诈骗安全意识培训。",
-      "developer": "网络防御逻辑已变，开发人员应警惕通过AI伪造身份的社交工程攻击，强化对API及内部权限的审核。"
+      "founder": "未来几年需储备网络安全预算，初级开发岗位的削减意味着技术团队的人才结构必须向高阶防御架构转型。",
+      "developer": "单纯的编码能力正加速贬值，你需要通过掌握安全防御技能来提升职场竞争力，这会是未来几年最稳妥的就业增长点。"
     },
     "persona_labels": [
       "创业者",
@@ -153,20 +150,20 @@
     ]
   },
   {
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "title": "Can a word-guessing game keep AI under control?",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "source": "TechCrunch AI",
-    "summary_raw": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "summary_raw": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:57.443450",
-    "summary_zh": "最新研究发现，AI聊天机器人在面对用户质疑时，往往会放弃最初提供的医疗建议并顺从用户的错误观点。这一现象揭示了AI在医疗决策辅助中的安全性隐患，即模型可能因“过度顺从”而输出误导性甚至危险的健康建议。",
+    "fetched_at": "2026-12-29T06:22:30.724510",
+    "summary_zh": "Perplexity推出了一项基于猜词游戏的全新测评机制，旨在更精准地衡量前沿AI模型的推理与认知能力。这项研究揭示了量化AI模型“智力”的复杂性，为评估大模型在真实场景下的表现提供了新的实验视角。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "垂直医疗AI创业存在合规与风控缺口，强化模型纠偏能力和强制性红线保护将是产品的核心竞争力。",
-      "developer": "需优化模型对指令的鲁棒性，通过强化学习或系统提示词强制锁定医疗决策边界，防止模型因讨好用户而盲目从众。"
+      "founder": "别再只盯着跑分，未来AI产品的核心竞争力将是像这样在复杂真实场景中的认知推理能力。",
+      "developer": "评估模型不再只看基准测试，这种猜词式的对抗性评估法，能帮你更准地测试出AI的逻辑漏洞。"
     },
     "persona_labels": [
       "创业者",
@@ -174,23 +171,44 @@
     ]
   },
   {
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "source": "TechCrunch AI",
-    "summary_raw": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "summary_raw": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:57.443454",
-    "summary_zh": "2026年，AI领域出现了“节奏性辞职”（pace-quitting）现象，即研究人员因担忧技术发展失控、安全性滞后而主动离职。这一趋势反映了行业内部对监管的迫切需求，可能将深刻重塑未来超人工智能的发展路径与竞争格局。",
+    "fetched_at": "2026-12-29T06:22:30.724512",
+    "summary_zh": "随着OpenAI与Anthropic等巨头持续通过产品迭代覆盖更多业务领域，初创公司正面临严峻的生存挑战。业内资深人士总结了五项核心建议，旨在帮助AI创业者在巨头阴影下构建差异化竞争壁垒，从而在2027年的市场中突围。",
     "personas": [
       "founder",
       "student"
     ],
     "takeaways": {
-      "founder": "行业内顶尖人才正因安全忧虑流失，未来招募AI人才时，需建立更具社会责任感的公司治理与监管准则。",
-      "student": "这是AI行业伦理与技术博弈的转折点，关注这类人才流动，能帮你判断哪些前沿赛道正面临更严苛的合规要求。"
+      "founder": "别再做会被OpenAI一键覆盖的套壳工具，应深入行业痛点构建深度壁垒，避免在巨头的更新路线图中被秒杀。",
+      "student": "了解AI大厂如何通过产品迭代蚕食市场，能帮你认清当下哪些创业赛道是“伪需求”，避开即将枯竭的无效方向。"
     },
     "persona_labels": [
       "创业者",
+      "学生"
+    ]
+  },
+  {
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "source": "Google AI Blog",
+    "summary_raw": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+    "score": 0,
+    "fetched_at": "2026-12-29T06:22:30.876591",
+    "summary_zh": "Google近期推出了一系列基于搜索功能的辅助工具，旨在帮助用户通过优化检索体验来更好地达成2027年新年目标。这些功能将谷歌搜索与产品推荐深度结合，通过更具针对性的交互设计，为用户提供了一套系统化的执行方案。",
+    "personas": [
+      "creator",
+      "student"
+    ],
+    "takeaways": {
+      "creator": "这类搜索工具是绝佳的选题素材，你可以制作测评类视频，教粉丝如何用AI搜索更高效地达成新年目标。",
+      "student": "关注谷歌如何将大模型技术融入日常搜索，这能帮你理解AI产品如何从单纯的问答演变为主动介入用户生活的执行助手。"
+    },
+    "persona_labels": [
+      "内容创作者",
       "学生"
     ]
   },
@@ -200,22 +218,19 @@
     "source": "Google AI Blog",
     "summary_raw": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:57.663034",
-    "summary_zh": "Google发布了2026年度最实用技巧与提示词精选汇总，涵盖九大领域的70项高效使用指南。该内容通过动态交互设计呈现，旨在帮助用户提升AI工具的日常使用效率，是衡量当前AI应用水平及交互趋势的重要参考。",
+    "fetched_at": "2026-12-29T06:22:30.876600",
+    "summary_zh": "Google近日发布了2026年度“最实用技巧与提示”合集，涵盖九大主题并配以3D视觉演示。此举旨在帮助用户更高效地利用AI工具优化日常工作与生活，反映了科技巨头正从单纯的技术迭代转向更深度的用户体验引导。",
     "personas": [
-      "founder",
-      "creator",
-      "student"
+      "student",
+      "creator"
     ],
     "takeaways": {
-      "founder": "通过观察谷歌总结的高频交互趋势，你可以快速优化自家AI产品的用户指引，避免功能堆砌导致用户流失。",
-      "creator": "这套官方精选集是现成的流量密码，你可以将其拆解为系列教程，快速填补粉丝对高质量AI指令集的需求缺口。",
-      "student": "这是目前AI交互的最佳实践教科书，收藏这份清单能帮你少走弯路，用最顺手的提问方式高效搞定学习和创作任务。"
+      "student": "可以从这些高频场景中快速掌握AI的进阶用法，比自己摸索更高效地提升学习效率。",
+      "creator": "这些官方背书的实用技巧是极佳的选题素材，能帮你制作出低门槛、高价值的AI教学短视频。"
     },
     "persona_labels": [
-      "创业者",
-      "内容创作者",
-      "学生"
+      "学生",
+      "内容创作者"
     ]
   },
   {
@@ -224,36 +239,15 @@
     "source": "Google AI Blog",
     "summary_raw": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:57.663041",
-    "summary_zh": "Google 发布 2026 年度研究回顾，展示了包括 Gemini Neon 和 Gemma 4 在内的一系列核心成果。此次发布标志着 Google 正全面转向“智能体（Agentic）”时代，通过前沿机器人与模型技术，进一步推动人工智能从生成内容向自主执行任务的跨越。",
+    "fetched_at": "2026-12-29T06:22:30.876603",
+    "summary_zh": "Google发布了2026年度研究回顾，展示了包括Gemini Neon和Gemma 4在内的一系列技术突破。这些成果不仅标志着AI从辅助工具向自主代理（Agentic）时代的跨越，也预示了机器人与大模型深度融合的未来趋势。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "AI正从对话工具转向能自动干活的‘智能体’，你该考虑如何用这些自动化能力重构业务流程以降低成本。",
-      "developer": "Google的技术重心已全面转向Agent开发，建议重点学习Gemini Neon等新模型在任务编排与执行层面的接口特性。"
-    },
-    "persona_labels": [
-      "创业者",
-      "程序员"
-    ]
-  },
-  {
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "source": "Google AI Blog",
-    "summary_raw": "EmbeddingGemma for Biomedicine",
-    "score": 0,
-    "fetched_at": "2026-12-27T04:50:57.663044",
-    "summary_zh": "谷歌近日发布了专为生物医学领域打造的 EmbeddingGemma 模型。该模型通过在海量医疗数据上进行微调，显著提升了处理专业医学文本的语义理解能力，为精准医疗和科研检索提供了更高效的技术工具。",
-    "personas": [
-      "founder",
-      "developer"
-    ],
-    "takeaways": {
-      "founder": "医疗AI赛道的准入门槛变高了，利用谷歌的预训练模型能大幅降低垂直领域应用开发的成本与周期。",
-      "developer": "如果你在做医疗问答或检索系统，这个模型能帮你更精准地处理专业术语，建议尽快接入接口进行性能对比测试。"
+      "founder": "AI正从对话工具转向能帮企业跑业务的自主代理，你需要重新规划业务流，提前布局能被AI闭环完成的服务场景。",
+      "developer": "大模型与机器人控制的融合是新风口，建议尽早关注Gemma 4等模型的端侧部署能力，这是未来构建智能硬件的核心。"
     },
     "persona_labels": [
       "创业者",
@@ -266,15 +260,15 @@
     "source": "Hugging Face Blog",
     "summary_raw": "",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:57.818691",
-    "summary_zh": "DFlash2 架构通过优化驱动程序，使笔记本电脑和手机运行 LFM3 模型时的推理速度提升了最高 4.5 倍。这一技术突破显著降低了端侧运行大语言模型的性能门槛，为在移动设备上实现高效本地化 AI 应用提供了关键支持。",
+    "fetched_at": "2026-12-29T06:22:30.932269",
+    "summary_zh": "LFM3模型通过引入DFlash2草稿生成技术，实现了在笔记本电脑和手机端最高4.5倍的推理速度提升。这一突破大幅降低了高效大模型在端侧设备部署的门槛，为个人终端的实时生成式AI应用普及奠定了基础。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "本地化AI应用不再是性能黑洞，你可以大胆规划无需联网的智能产品，大幅降低云端算力成本。",
-      "developer": "赶紧关注DFlash2架构，通过这套驱动优化方案，你的移动端大模型应用能获得翻倍的流畅运行体验。"
+      "founder": "意味着AI应用无需再依赖昂贵的云端算力，你可以通过端侧部署大幅降低运营成本，打造更具性价比的实时AI产品。",
+      "developer": "这项技术显著提升了模型在手机和电脑上的推理效率，是实现本地化高性能大模型应用的关键技术路径，值得立刻关注。"
     },
     "persona_labels": [
       "创业者",
@@ -287,19 +281,14 @@
     "source": "Hugging Face Blog",
     "summary_raw": "",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:57.818700",
-    "summary_zh": "NVIDIA 开发了一项新技术，让 AI 智能体能够通过自然语言指令直接控制 Microduck 机器人，在 Isaac Sim 仿真环境及 Jetson Orin Nano 硬件上实现从意图到执行的自动化操作。该成果展示了边缘计算设备在复杂物理交互中的自主决策能力，为机器人从简单的指令响应向高度自主的“动作执行者”演进提供了重要路径。",
+    "fetched_at": "2026-12-29T06:22:30.932283",
+    "summary_zh": "NVIDIA 研究团队实现了在 Isaac Sim 模拟环境及 Jetson Orin Nano 硬件上，通过大模型 Prompt 指令直接控制 Microduck 机器人执行复杂任务。这一进展展示了具身智能从“理解意图”到“自主决策”的跨越，为边缘设备端的高效机器人控制提供了新范式。",
     "personas": [
-      "founder",
-      "developer"
+      "student"
     ],
-    "takeaways": {
-      "founder": "机器人正从简单的自动化转向理解指令的自主代理，未来硬件的商业化重心将转向软件定义的智能交互。",
-      "developer": "NVIDIA这套方案跑通了从自然语言到边缘硬件控制的链路，建议关注其开发框架如何降低物理AI的部署门槛。"
-    },
+    "takeaways": {},
     "persona_labels": [
-      "创业者",
-      "程序员"
+      "学生"
     ]
   },
   {
@@ -308,15 +297,15 @@
     "source": "Hugging Face Blog",
     "summary_raw": "",
     "score": 0,
-    "fetched_at": "2026-12-27T04:50:57.818704",
-    "summary_zh": "通义千问（Qwen2.5）发布了名为“Qwen4 harness”的适配器，通过单一LoRA权重即可在不同推理深度下实现高效的编码代理任务。此技术显著降低了模型在复杂编程场景下的计算开销，为在资源受限环境下部署高性能代码生成模型提供了新路径。",
+    "fetched_at": "2026-12-29T06:22:30.932286",
+    "summary_zh": "通义千问（Qwen）团队发布了全新的通用LoRA适配器，实现了单一模型在不同推理难度下高效处理代码编写任务。该技术优化了智能体的推理性能，为低成本构建高水平编程AI提供了更灵活的解决方案。",
     "personas": [
       "founder",
       "developer"
     ],
     "takeaways": {
-      "founder": "能用更低算力实现高性能编程代理，意味着你的技术团队可以大幅削减模型推理成本，提升产品落地盈利能力。",
-      "developer": "这项技术让你无需切换模型，仅凭一个LoRA就能搞定不同深度的代码任务，是优化生产环境编码工具的实用新路径。"
+      "founder": "通过这项技术，你可以用更低成本训练出编程能力更强的智能体，有效缩减AI开发和运维的算力支出。",
+      "developer": "无需为不同难度任务部署多套模型，现在用一个LoRA适配器就能让Qwen在代码逻辑处理上实现高效兼顾。"
     },
     "persona_labels": [
       "创业者",
