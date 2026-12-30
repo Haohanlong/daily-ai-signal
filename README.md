@@ -4,7 +4,7 @@
 
 ## 这是什么
 
-每天自动抓取 Hacker News 与几个权威英文AI资讯源（OpenAI Blog、TechCrunch AI、Google AI Blog、Hugging Face Blog、VentureBeat AI），用大模型生成简体中文摘要，产出一份可以在几分钟内读完的每日AI资讯精选。
+每天自动抓取 Hacker News 与几个权威英文AI资讯源（OpenAI Blog、Anthropic News、TechCrunch AI、Google AI Blog、Hugging Face Blog、VentureBeat AI），用大模型生成简体中文摘要，产出一份可以在几分钟内读完的每日AI资讯精选。
 
 ## 为什么做这个
 
@@ -16,7 +16,7 @@
 
 ## MVP做什么
 
-- 抓取：Hacker News（Algolia搜索API，按AI相关关键词）+ 5个英文AI资讯RSS源
+- 抓取：Hacker News（Algolia搜索API，按AI相关关键词）+ 5个英文AI资讯RSS源 + Anthropic新闻页
 - 去重：跨源去重，避免同一条新闻重复出现
 - 精选：每个来源分摊配额，每天精选约15条（对齐LLM免费层每日请求上限）
 - 中文摘要：用Gemini生成2-3句话的中文摘要，说清楚"发生了什么"和"为什么值得关注"

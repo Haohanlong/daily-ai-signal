@@ -13,6 +13,7 @@ import json
 import time
 from dotenv import load_dotenv
 from google import genai
+from google.genai import types
 
 from article import get_body
 from fetch_sources import collect_all
@@ -28,7 +29,8 @@ MODEL = "gemini-3.1-flash-lite"  # 摘要这种提取型任务用不着3.5 Flash
 CACHE_PATH = "summary_cache.json"
 OUTPUT_PATH = "summarized_news.json"
 
-client = genai.Client()  # 自动从环境变量GEMINI_API_KEY读取
+# 单次请求最多等60秒。不设超时的话,对方不响应时程序会一直卡住
+client = genai.Client(http_options=types.HttpOptions(timeout=60_000))  # 自动从环境变量GEMINI_API_KEY读取
 
 
 def select_daily_picks(news: list, max_items: int = 15) -> list:
@@ -96,9 +98,8 @@ def summarize_item(item: dict, retry: bool = True) -> str | None:
         )
         return response.text.strip()
     except Exception as e:
-        err_str = str(e)
-        if retry and ("429" in err_str or "503" in err_str):
-            print("  触发限流/服务繁忙,多等20秒后重试一次...")
+        if retry:
+            print(f"  请求失败({e}),等20秒后重试一次...")
             time.sleep(20)
             return summarize_item(item, retry=False)
         print(f"  总结失败: {e}")
@@ -117,6 +118,7 @@ def main():
     print(f"本次精选 {len(daily_picks)} 条进行总结(免费层每日限额20次)\n")
 
     new_count = 0
+    failures = 0  # 连续失败次数
     for i, item in enumerate(daily_picks, 1):
         url = "v2:" + item["url"]  # v2: 旧缓存里有只凭标题写出来的摘要，不能再用
         if url in cache:
@@ -126,12 +128,16 @@ def main():
         new_count += 1
         print(f"[{i}/{len(daily_picks)}] 新条目,总结中: {item['title'][:50]}...")
         summary = summarize_item(item)
+        if summary is None:
+            failures += 1
+            if failures >= 3:
+                print("  连续3条失败,配额可能已耗尽,今天先跑到这里")
+                break
+            continue
+        failures = 0
         item["summary_zh"] = summary
         cache[url] = summary
         save_cache(cache)  # 每条都存一次,中途中断也不丢进度
-        if summary is None:
-            print("  配额可能已耗尽,今天先跑到这里,明天配额重置后继续")
-            break
         time.sleep(SECONDS_BETWEEN_CALLS)
 
     # 模型判断正文不可用的、以及没总结成功的，都不发布

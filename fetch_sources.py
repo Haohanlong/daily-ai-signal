@@ -10,6 +10,7 @@ import os
 import ssl
 import requests
 import feedparser
+import html
 import time
 from datetime import datetime
 from dotenv import load_dotenv
@@ -57,12 +58,18 @@ def get_reddit_client():
 
 RSS_FEEDS = {
     "OpenAI Blog": "https://openai.com/news/rss.xml",
-    "Anthropic News": "https://www.anthropic.com/news/rss.xml",
     "TechCrunch AI": "https://techcrunch.com/category/artificial-intelligence/feed/",
     "Google AI Blog": "https://blog.google/technology/ai/rss/",
     "Hugging Face Blog": "https://huggingface.co/blog/feed.xml",
-    "VentureBeat AI": "https://venturebeat.com/category/ai/feed/",
+    # venturebeat.com自己的feed会拦截脚本(429),改用它的FeedBurner地址
+    "VentureBeat AI": "https://feeds.feedburner.com/venturebeat/SZYF",
 }
+
+# 这个地址是VentureBeat全站内容,只保留AI相关的
+AI_ONLY_FILTER = {"VentureBeat AI"}
+
+# Anthropic没有RSS,直接读新闻列表页
+ANTHROPIC_NEWS_URL = "https://www.anthropic.com/news"
 
 # 用更接近真实浏览器的UA，公开json接口对"一看就是脚本"的UA更容易403
 HEADERS = {
@@ -146,11 +153,16 @@ def fetch_reddit(subreddit, limit=25):
 def fetch_rss(name, url):
     items = []
     try:
-        feed = feedparser.parse(url)
+        # feedparser自己下载没有超时,对方不响应会一直卡住,所以先用requests下载
+        resp = requests.get(url, headers=HEADERS, timeout=20)
+        resp.raise_for_status()
+        feed = feedparser.parse(resp.content)
         if feed.bozo:
             # bozo=1 说明解析时遇到问题(链接失效/格式错误/被重定向到非法内容等)
             print(f"[RSS {name}] 解析异常: {feed.bozo_exception}")
         entries = feed.entries[:20]
+        if name in AI_ONLY_FILTER:
+            entries = [e for e in entries if is_ai_related(e.get("title", ""))]
         print(f"[RSS {name}] 抓到 {len(entries)} 条")
         for entry in entries:
             items.append({
@@ -163,6 +175,45 @@ def fetch_rss(name, url):
             })
     except Exception as e:
         print(f"[RSS {name}] 抓取失败: {e}")
+    return items
+
+
+# ---------- 抓取: Anthropic新闻页 ----------
+
+def _strip_tags(fragment: str) -> str:
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", fragment)).split())
+
+
+def parse_anthropic_news(page: str) -> list:
+    """新闻列表里每一行都带data-listing-row,取其中的链接、标题和简介(页面已按日期倒序)"""
+    items = []
+    for row in page.split("data-listing-row=")[1:]:
+        link = re.search(r'href="(/[^"]+)"', row)
+        title = re.search(r"<h3[^>]*>(.*?)</h3>", row, re.S)
+        if not link or not title:
+            continue
+        summary = re.search(r"<p[^>]*>(.*?)</p>", row, re.S)
+        items.append({
+            "title": _strip_tags(title.group(1)),
+            "url": "https://www.anthropic.com" + html.unescape(link.group(1)),
+            "source": "Anthropic News",
+            "summary_raw": _strip_tags(summary.group(1))[:500] if summary else "",
+            "score": 0,
+            "fetched_at": datetime.now().isoformat(),
+        })
+    return items[:20]
+
+
+def fetch_anthropic_news() -> list:
+    try:
+        resp = requests.get(ANTHROPIC_NEWS_URL, headers=HEADERS, timeout=20)
+        resp.raise_for_status()
+        resp.encoding = "utf-8"
+        items = parse_anthropic_news(resp.text)
+    except Exception as e:
+        print(f"[Anthropic News] 抓取失败: {e}")
+        return []
+    print(f"[Anthropic News] 抓到 {len(items)} 条" + ("" if items else ",页面结构可能变了"))
     return items
 
 
@@ -200,6 +251,9 @@ def collect_all():
     for name, url in RSS_FEEDS.items():
         print(f"抓取 {name}...")
         all_items += fetch_rss(name, url)
+
+    print("抓取 Anthropic News...")
+    all_items += fetch_anthropic_news()
 
     all_items = dedupe(all_items)
     all_items.sort(key=lambda x: x["score"], reverse=True)

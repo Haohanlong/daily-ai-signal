@@ -12,6 +12,7 @@ import json
 import time
 from dotenv import load_dotenv
 from google import genai
+from google.genai import types
 
 load_dotenv()
 
@@ -32,7 +33,8 @@ PERSONAS = {
 
 DEFAULT_PERSONAS = ["student"]
 
-client = genai.Client()
+# 单次请求最多等60秒。不设超时的话,对方不响应时程序会一直卡住
+client = genai.Client(http_options=types.HttpOptions(timeout=60_000))
 
 
 def load_json(path: str, default):
@@ -83,9 +85,8 @@ def classify_item(item: dict, retry: bool = True) -> dict:
         takeaways = {k: v for k, v in parsed.get("takeaways", {}).items() if k in keys}
         return {"personas": keys, "takeaways": takeaways}
     except Exception as e:
-        err_str = str(e)
-        if retry and ("429" in err_str or "503" in err_str):
-            print("  触发限流,等待20秒后重试...")
+        if retry:
+            print(f"  请求失败({e}),等20秒后重试一次...")
             time.sleep(20)
             return classify_item(item, retry=False)
         print(f"  分类失败,回退到默认标签: {e}")
