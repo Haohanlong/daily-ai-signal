@@ -14,6 +14,7 @@ import time
 from dotenv import load_dotenv
 from google import genai
 
+from article import get_body
 from fetch_sources import collect_all
 
 load_dotenv()
@@ -47,7 +48,17 @@ def select_daily_picks(news: list, max_items: int = 15) -> list:
     for source in sources:
         # HN按score排序取最热的,RSS按原顺序(通常是最新的)取前几条
         items = sorted(by_source[source], key=lambda x: x.get("score", 0), reverse=True)
-        picks.extend(items[:per_source_cap])
+        # 按顺序往下找，直到这个来源凑够几条"读得到正文"的新闻
+        taken = 0
+        for item in items:
+            if taken >= per_source_cap:
+                break
+            item["body"] = get_body(item)
+            if not item["body"]:
+                print(f"  跳过（读不到正文）: {item['title'][:50]}")
+                continue
+            picks.append(item)
+            taken += 1
 
     return picks[:max_items]
 
@@ -66,14 +77,14 @@ def save_cache(cache: dict):
 
 
 def build_prompt(item: dict) -> str:
-    context = item["title"]
-    if item.get("summary_raw"):
-        context += f"\n\n补充信息: {item['summary_raw'][:300]}"
-
     return f"""你是一个AI科技新闻编辑,请用简体中文把下面这条新闻总结成2-3句话,
 要求: 说清楚"发生了什么"和"为什么值得关注",语气客观简洁,不要用"本文/该文章"这类翻译腔。
+重要: 只能使用下面给出的标题和正文里的信息。不要补充你记得的背景、公司动态、产品名、版本号、日期或数字。
+如果正文和标题说的不是一回事,或正文只是报错、登录、订阅提示,只回复: SKIP
 
-标题: {context}
+标题: {item["title"]}
+
+正文: {item["body"]}
 """
 
 
@@ -107,7 +118,7 @@ def main():
 
     new_count = 0
     for i, item in enumerate(daily_picks, 1):
-        url = item["url"]
+        url = "v2:" + item["url"]  # v2: 旧缓存里有只凭标题写出来的摘要，不能再用
         if url in cache:
             item["summary_zh"] = cache[url]
             continue
@@ -123,10 +134,15 @@ def main():
             break
         time.sleep(SECONDS_BETWEEN_CALLS)
 
+    # 模型判断正文不可用的、以及没总结成功的，都不发布
+    daily_picks = [i for i in daily_picks if i.get("summary_zh") and not i["summary_zh"].startswith("SKIP")]
+    for item in daily_picks:
+        item.pop("body", None)
+
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(daily_picks, f, ensure_ascii=False, indent=2)
 
-    print(f"\n完成: 本次新总结 {new_count} 条,缓存命中 {len(daily_picks) - new_count} 条")
+    print(f"\n完成: 本次新总结 {new_count} 条,发布 {len(daily_picks)} 条")
     print(f"结果存到 {OUTPUT_PATH}")
 
 
